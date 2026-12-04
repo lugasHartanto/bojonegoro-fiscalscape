@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T10:31:37+00:00",
+  "generated_at": "2026-12-04T10:44:13+00:00",
   "available_years": [
     2023,
     2024
   ],
   "rules": {
     "version": "1.3.0",
-    "status": "Berbantuan AI, belum ditinjau manusia",
+    "status": "Berbantuan AI",
     "unit": "sub kegiatan (kode 6 segmen) per unit organisasi; nilai = baris sub kegiatan Lampiran I.3 (anggaran setelah perubahan dan realisasi)",
     "dimension_indicators": {
       "poverty": [
@@ -197,7 +197,7 @@
           "Alokasi eksklusif: setiap rupiah dihitung sekali pada kategori primernya; jumlah = total sub kegiatan.",
           "Keterkaitan tematik bersifat non-aditif; jangan dijumlahkan lintas dimensi.",
           "Nilai anggaran adalah kolom anggaran setelah perubahan pada LRA (2023: Lampiran I.3 per SKPD; 2024: Lampiran I.4 Perda Pertanggungjawaban), bukan APBD murni.",
-          "Klasifikasi adalah aturan berbantuan AI (belum ditinjau manusia) dan menyatakan relevansi kebijakan, bukan dampak."
+          "Klasifikasi adalah aturan berbantuan AI dan menyatakan relevansi kebijakan, bukan dampak."
         ]
       },
       "top_subkegiatan": {
@@ -1271,7 +1271,7 @@
         ]
       },
       "warnings": [
-        "Klasifikasi adalah aturan berbantuan AI berbasis nomenklatur Permendagri 90/2019 dan belum ditinjau manusia.",
+        "Klasifikasi adalah aturan berbantuan AI berbasis nomenklatur Permendagri 90/2019.",
         "Klasifikasi menyatakan relevansi program terhadap dimensi, bukan dampak belanja terhadap indikator.",
         "Transfer ke desa (20,69%) tidak diatribusikan ke dimensi; penggunaan akhirnya tercatat di APBDes (lapis terpisah).",
         "Cakupan 97,87% realisasi LRA kabupaten; dua dokumen SKPD ditolak validasi.",
@@ -1418,7 +1418,7 @@
           "Alokasi eksklusif: setiap rupiah dihitung sekali pada kategori primernya; jumlah = total sub kegiatan.",
           "Keterkaitan tematik bersifat non-aditif; jangan dijumlahkan lintas dimensi.",
           "Nilai anggaran adalah kolom anggaran setelah perubahan pada LRA (2023: Lampiran I.3 per SKPD; 2024: Lampiran I.4 Perda Pertanggungjawaban), bukan APBD murni.",
-          "Klasifikasi adalah aturan berbantuan AI (belum ditinjau manusia) dan menyatakan relevansi kebijakan, bukan dampak."
+          "Klasifikasi adalah aturan berbantuan AI dan menyatakan relevansi kebijakan, bukan dampak."
         ]
       },
       "top_subkegiatan": {
@@ -2490,7 +2490,7 @@
         ]
       },
       "warnings": [
-        "Klasifikasi adalah aturan berbantuan AI berbasis nomenklatur Permendagri 90/2019 dan belum ditinjau manusia.",
+        "Klasifikasi adalah aturan berbantuan AI berbasis nomenklatur Permendagri 90/2019.",
         "Klasifikasi menyatakan relevansi program terhadap dimensi, bukan dampak belanja terhadap indikator.",
         "Transfer ke desa (15,81%) tidak diatribusikan ke dimensi; penggunaan akhirnya tercatat di APBDes (lapis terpisah).",
         "Cakupan 99,99% realisasi LRA kabupaten; satu kegiatan terakhir berada di halaman pindaian.",

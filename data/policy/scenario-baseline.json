@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:31:37+00:00",
+  "generated_at": "2026-12-04T10:44:13+00:00",
   "baseline_year": 2024,
   "basis": "Realisasi APBD 2024 (Perda 10/2025 Pertanggungjawaban APBD 2024), tahun teraudit terbaru",
   "disclaimer": "Simulasi eksploratif, bukan proyeksi resmi Pemerintah Kabupaten Bojonegoro dan bukan estimasi dampak kausal pembangunan.",
@@ -87,7 +87,7 @@
         "I"
       ]
     },
-    "source": "Lampiran I.4 Perda 10/2025; tier eksklusif, klasifikasi berbantuan AI, belum ditinjau manusia"
+    "source": "Lampiran I.4 Perda 10/2025; tier eksklusif, klasifikasi berbantuan AI"
   },
   "pilot_programs": {
     "irigasi": {

@@ -1,0 +1,252 @@
+{
+  "registry_version": "0.6.0",
+  "last_updated": "2026-12-01",
+  "note": "Status per Prompt 04 (2026-11-22).",
+  "sources": [
+    {
+      "source_id": "djpk-sikd-apbd",
+      "name": "SIKD — Data APBD",
+      "organization": "Direktorat Jenderal Perimbangan Keuangan, Kementerian Keuangan",
+      "url": "https://djpk.kemenkeu.go.id/portal/data/apbd",
+      "data_domains": [
+        "fiscal_regency"
+      ],
+      "status": "verified",
+      "expected_coverage": "Ringkasan APBD dan realisasi pemerintah daerah",
+      "verified_coverage": "Postur APBD Kab. Bojonegoro 2011–2026 (anggaran + realisasi, akun ringkas tanpa kode). 2011–2020 berlabel \"Murni/Perubahan\" (versi tidak spesifik); 2021–2026 berlabel \"Murni\". 2021 ditandai anomali oleh DJPK. 2026 s.d. November (YTD, diterima SIKD 21 Nov 2026). Prompt 03: ekspor bulanan kumulatif diunduh untuk 2021–2025; 2021–2022 hanya satu set data tahunan, 2023–2025 seri bulanan; Desember 2023 tidak diperbarui ke angka final.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Endpoint publik /portal/data/apbd dan /portal/csv_apbd (provinsi 13, pemda 04). Label versi anggaran tidak selalu sesuai dokumen daerah (lihat rekonsiliasi 2024). Label versi anggaran 2024 dan 2025 tidak sesuai dokumen daerah (lihat budget_version_inference.json)."
+    },
+    {
+      "source_id": "djpk-historical-archive",
+      "name": "Arsip Historis Keuangan Pemerintah Daerah",
+      "organization": "Direktorat Jenderal Perimbangan Keuangan, Kementerian Keuangan",
+      "url": "https://djpk.kemenkeu.go.id/?page_id=316",
+      "data_domains": [
+        "fiscal_regency"
+      ],
+      "status": "partially_available",
+      "expected_coverage": "Data keuangan daerah tahun-tahun sebelumnya, kandidat untuk periode 2013–2020",
+      "verified_coverage": "File LGF nasional (semua pemda) 2006–2017: anggaran, realisasi, fungsi/urusan, neraca. 112 dari 113 tautan merespons HTTP 200 (HEAD). Belum diunduh.",
+      "access_method": "manual_download",
+      "last_checked": "2026-11-22",
+      "notes": "Format zip/rar berukuran besar; perlu disaring ke Bojonegoro. Dua tautan tanpa tahun pada nama file."
+    },
+    {
+      "source_id": "bpkad-bojonegoro",
+      "name": "BPKAD Kabupaten Bojonegoro",
+      "organization": "Badan Pengelolaan Keuangan dan Aset Daerah Kabupaten Bojonegoro",
+      "url": "https://bpkad.bojonegorokab.go.id/",
+      "data_domains": [
+        "fiscal_regency"
+      ],
+      "status": "verified",
+      "expected_coverage": "Dokumen APBD, APBD perubahan, dan laporan realisasi daerah",
+      "verified_coverage": "Daftar dokumen transparansi 2009–2026 (JSON publik). Perda APBD tingkat kabupaten 2009–2024; 2025–2026 hanya per SKPD. LRA 2012–2025, LRA berjalan 2026 (s.d. 21 Sep 2026). Ringkasan Perda APBD 2021–2024. 28 PDF prioritas 2021–2026 diunduh. Prompt 03: LRA Lampiran I.3 per SKPD + PPKD 2023 (63 berkas) diunduh dan diparse (realisasi per sub kegiatan); sampel Rincian Perda/Penjabaran/DPA diperiksa.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Banyak PDF hasil pindaian tanpa lapisan teks (perlu OCR atau transkripsi manual). Daftar dokumen dimuat via /id/transparansi (DataTables). Ditemukan unggahan ganda dengan isi identik tetapi byte berbeda (PPKD = BPKAD 2023); deteksi duplikat berbasis isi diterapkan."
+    },
+    {
+      "source_id": "bps-bojonegoro",
+      "name": "BPS Kabupaten Bojonegoro",
+      "organization": "Badan Pusat Statistik Kabupaten Bojonegoro",
+      "url": "https://bojonegorokab.bps.go.id/",
+      "data_domains": [
+        "outcomes",
+        "statistics"
+      ],
+      "status": "verified",
+      "expected_coverage": "Indikator kemiskinan, IPM, PDRB, ketenagakerjaan, dan publikasi Kabupaten Dalam Angka",
+      "verified_coverage": "Siaran pers pertumbuhan ekonomi 2021–2025 (halaman + PDF; PDRB total dan tanpa migas), siaran pers kemiskinan Maret 2025 dan Maret 2026, tabel laju pertumbuhan menurut lapangan usaha (2025), tabel panjang jalan 2011–2013.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Situs Next.js; data dibaca dari payload yang dirender server tanpa API berkunci. Server sesekali membalas 522 (Cloudflare); percobaan ulang berhasil."
+    },
+    {
+      "source_id": "bappeda-bojonegoro",
+      "name": "Bappeda Kabupaten Bojonegoro",
+      "organization": "Badan Perencanaan Pembangunan Daerah Kabupaten Bojonegoro",
+      "url": "https://bappeda.bojonegorokab.go.id/",
+      "data_domains": [
+        "planning"
+      ],
+      "status": "partially_available",
+      "expected_coverage": "Dokumen perencanaan (RPJMD, RKPD) dan target indikator",
+      "verified_coverage": "RKPD dan Perubahan RKPD 2020–2027; RPJMD 2013–2018 (rancangan akhir), 2018–2023 (+perubahan), RPD 2024–2026, RPJMD 2025–2029. Tautan Google Drive publik; belum diunduh.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Dokumen disimpan di Google Drive, bukan di domain go.id."
+    },
+    {
+      "source_id": "satu-data-bojonegoro",
+      "name": "Satu Data Bojonegoro",
+      "organization": "Pemerintah Kabupaten Bojonegoro",
+      "url": "https://data.bojonegorokab.my.id/datasets",
+      "data_domains": [
+        "outcomes",
+        "statistics",
+        "spatial"
+      ],
+      "status": "partially_available",
+      "expected_coverage": "Dataset sektoral daerah",
+      "verified_coverage": "Pencarian \"apbd\" menghasilkan 1 dataset terkait (penerima Bankeu). Tidak menyediakan APBD agregat.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Domain .my.id; status resmi masih perlu konfirmasi."
+    },
+    {
+      "source_id": "siapdesa-bojonegoro",
+      "name": "SIAP Desa — APBDes",
+      "organization": "Pemerintah Kabupaten Bojonegoro",
+      "url": "https://siapdesa.bojonegorokab.go.id/web/apbdes",
+      "data_domains": [
+        "fiscal_village"
+      ],
+      "status": "accessibility_pending",
+      "expected_coverage": "APBDes per desa",
+      "verified_coverage": null,
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Halaman publik APBDes dapat diakses; data dimuat dinamis. Tidak diakuisisi (APBDes di luar lingkup Prompt 02)."
+    },
+    {
+      "source_id": "jdih-bojonegoro",
+      "name": "JDIH Kabupaten Bojonegoro",
+      "organization": "Bagian Hukum Sekretariat Daerah Kabupaten Bojonegoro",
+      "url": "https://jdih.bojonegorokab.go.id/",
+      "data_domains": [
+        "fiscal_regency",
+        "planning"
+      ],
+      "status": "partially_available",
+      "expected_coverage": "Perda dan Perbup APBD, penjabaran, dan perubahannya",
+      "verified_coverage": "Perbup 49/2025 (perubahan kedua penjabaran perubahan APBD 2025) terunduh dan dibaca dengan OCR. Entri 537 ('Perda 5/2024 tentang APBD 2025') menautkan berkas Perda 5/2020 tentang perangkat daerah.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "robots.txt mengizinkan /produk-hukum dan /storage. Berkas umumnya PDF pindaian."
+    },
+    {
+      "source_id": "bps-jatim",
+      "name": "BPS Provinsi Jawa Timur — Tabel Statistik",
+      "organization": "Badan Pusat Statistik Provinsi Jawa Timur",
+      "url": "https://jatim.bps.go.id/",
+      "data_domains": [
+        "outcomes",
+        "statistics"
+      ],
+      "status": "verified",
+      "expected_coverage": "Indikator kabupaten/kota se-Jawa Timur",
+      "verified_coverage": "Tabel per tahun (sumber-3): IPM 2013–2025, kemiskinan 2017–2025, TPT/TPAK 2017–2025, pertumbuhan PDRB 2014–2025, PDRB per kapita 2016–2025; tabel statis komponen IPM 2017–2022 dan IPM 2013–2018; tabel IPM LF SP2020 (2026).",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Tabel sumber-2 hanya merender tahun terbaru; tahun lain dimuat di sisi klien dan tidak diambil. Tidak ada robots.txt (404)."
+    },
+    {
+      "source_id": "brida-bojonegoro-prisa",
+      "name": "Pedoman Teknis PRISA 2026",
+      "organization": "Badan Riset dan Inovasi Daerah Kabupaten Bojonegoro",
+      "url": "https://brida.bojonegorokab.go.id/",
+      "data_domains": [
+        "planning"
+      ],
+      "status": "verified",
+      "expected_coverage": "Ketentuan kompetisi policy brief PRISA 2026",
+      "verified_coverage": "Pedoman 7 halaman: tema, sub tema A–E, ketentuan teknis (maks. 8 halaman, PDF), bobot penilaian, jadwal (pengiriman 21 Nov–4 Des 2026).",
+      "access_method": "document_request",
+      "last_checked": "2026-11-22",
+      "notes": "Berkas diberikan oleh pengguna; tidak tersedia di web publik saat dicari 2026-11-22."
+    },
+    {
+      "source_id": "openalex",
+      "name": "OpenAlex",
+      "organization": "OurResearch",
+      "url": "https://api.openalex.org",
+      "data_domains": [
+        "literature"
+      ],
+      "status": "verified",
+      "expected_coverage": "Scholarly metadata (titles, abstracts, DOIs)",
+      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22 (Prompt 08)",
+      "access_method": "open_data_api",
+      "last_checked": "2026-11-22",
+      "notes": "Unauthenticated; no e-mail or credentials sent; metadata only."
+    },
+    {
+      "source_id": "crossref",
+      "name": "Crossref REST API",
+      "organization": "Crossref",
+      "url": "https://api.crossref.org",
+      "data_domains": [
+        "literature"
+      ],
+      "status": "verified",
+      "expected_coverage": "Scholarly metadata (titles, abstracts, DOIs)",
+      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22 (Prompt 08)",
+      "access_method": "open_data_api",
+      "last_checked": "2026-11-22",
+      "notes": "Unauthenticated; no e-mail or credentials sent; metadata only."
+    },
+    {
+      "source_id": "semanticscholar",
+      "name": "Semantic Scholar Academic Graph API",
+      "organization": "Allen Institute for AI",
+      "url": "https://api.semanticscholar.org",
+      "data_domains": [
+        "literature"
+      ],
+      "status": "verified",
+      "expected_coverage": "Scholarly abstracts / open-access full texts",
+      "verified_coverage": "Unauthenticated; abstracts for 3 studies attempted (none returned).",
+      "access_method": "open_data_api",
+      "last_checked": "2026-11-22",
+      "notes": "Unauthenticated; abstracts for 3 studies attempted (none returned)."
+    },
+    {
+      "source_id": "open-access-repositories",
+      "name": "Open-access repositories (MPRA, eScholarship, Utrecht PEEG, Eawag DORA)",
+      "organization": "Various academic repositories",
+      "url": "https://mpra.ub.uni-muenchen.de",
+      "data_domains": [
+        "literature"
+      ],
+      "status": "verified",
+      "expected_coverage": "Scholarly abstracts / open-access full texts",
+      "verified_coverage": "Open-access copies of 4 papers for local reading only; not redistributed.",
+      "access_method": "web_portal",
+      "last_checked": "2026-11-22",
+      "notes": "Open-access copies of 4 papers for local reading only; not redistributed."
+    },
+    {
+      "source_id": "big-geoservices",
+      "name": "Badan Informasi Geospasial — layanan batas wilayah administrasi (ArcGIS REST)",
+      "organization": "Badan Informasi Geospasial (BIG)",
+      "url": "https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH",
+      "data_domains": [
+        "spatial"
+      ],
+      "status": "verified",
+      "expected_coverage": "Batas kabupaten, kecamatan, dan desa/kelurahan dengan kode wilayah Kemendagri",
+      "verified_coverage": "Kabupaten Bojonegoro (KDPKAB 35.22): 28 kecamatan, 430 desa/kelurahan; edisi Juni 2026",
+      "access_method": "open_data_api",
+      "last_checked": "2026-12-01",
+      "notes": "Layanan publik tanpa autentikasi; tidak ada robots.txt. Lisensi rinci belum diverifikasi (Peraturan BIG No. 5 Tahun 2025 mengatur penyebarluasan)."
+    },
+    {
+      "source_id": "jdih-nasional",
+      "name": "JDIH Nasional — peraturan.go.id",
+      "organization": "Kementerian Hukum Republik Indonesia",
+      "url": "https://peraturan.go.id",
+      "data_domains": [
+        "planning"
+      ],
+      "status": "verified",
+      "expected_coverage": "Teks resmi undang-undang dan peraturan pemerintah",
+      "verified_coverage": "UU 1/2022 (batang tubuh dan penjelasan) untuk verifikasi ketentuan belanja di simulator Policy Lab",
+      "access_method": "manual_download",
+      "last_checked": "2026-12-01",
+      "notes": "PDF publik tanpa autentikasi; robots.txt mengizinkan semua agen."
+    }
+  ]
+}

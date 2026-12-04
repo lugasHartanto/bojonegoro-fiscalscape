@@ -1,0 +1,567 @@
+{
+  "registry_version": "0.3.0",
+  "last_updated": "2026-11-22",
+  "note": "Candidate indicators for five dimensions (Prompt 04). 'extracted' = normalized into data/processed/outcomes. Coverage per year: data/metadata/outcome-coverage-matrix.json. No values are stored here.",
+  "indicators": [
+    {
+      "indicator_id": "poverty_rate_p0",
+      "dimension": "poverty",
+      "name": "Persentase Penduduk Miskin (P0), Maret",
+      "definition": "Persentase penduduk dengan rata-rata pengeluaran per kapita per bulan di bawah garis kemiskinan (Susenas Maret).",
+      "unit": "persen",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency",
+        "province"
+      ],
+      "methodological_changes": [
+        "2023: BPS tidak menghitung kemiskinan September (catatan tabel); seri Maret tidak terdampak."
+      ],
+      "research_relevance": "Ukuran utama dimensi kemiskinan; target RPJMD.",
+      "availability_note": "Tabel BPS Jatim per kabupaten 2017–2025 + rilis BPS Bojonegoro Maret 2026.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "poor_population",
+      "dimension": "poverty",
+      "name": "Jumlah Penduduk Miskin, Maret",
+      "definition": "Jumlah penduduk dengan pengeluaran di bawah garis kemiskinan.",
+      "unit": "ribu jiwa",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Skala absolut kemiskinan.",
+      "availability_note": "Tabel BPS Jatim 2017–2025 + rilis Maret 2026.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "poverty_line",
+      "dimension": "poverty",
+      "name": "Garis Kemiskinan, Maret",
+      "definition": "Nilai pengeluaran minimum makanan dan non-makanan per kapita per bulan.",
+      "unit": "rupiah/kapita/bulan",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Konteks biaya hidup; nominal, tidak disesuaikan inflasi.",
+      "availability_note": "Tabel BPS Jatim 2017–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "poverty_gap_p1",
+      "dimension": "poverty",
+      "name": "Indeks Kedalaman Kemiskinan (P1)",
+      "definition": "Rata-rata kesenjangan pengeluaran penduduk miskin terhadap garis kemiskinan.",
+      "unit": "indeks",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Kedalaman kemiskinan.",
+      "availability_note": "Siaran pers Profil Kemiskinan BPS Bojonegoro (PDF, Tabel 2) 2013–2026.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "poverty_severity_p2",
+      "dimension": "poverty",
+      "name": "Indeks Keparahan Kemiskinan (P2)",
+      "definition": "Ketimpangan pengeluaran di antara penduduk miskin.",
+      "unit": "indeks",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "P2 Maret 2025: ringkasan PDF 2025 menulis 0,48, tabel PDF 2025 dan 2026 menulis 0,27 (dicatat sebagai konflik sumber)."
+      ],
+      "research_relevance": "Keparahan kemiskinan.",
+      "availability_note": "Siaran pers Profil Kemiskinan BPS Bojonegoro (PDF, Tabel 2) 2013–2026.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "gini_ratio",
+      "dimension": "poverty",
+      "name": "Rasio Gini",
+      "definition": "Ukuran ketimpangan pengeluaran.",
+      "unit": "rasio",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Ketimpangan.",
+      "availability_note": "Tidak ditemukan pada tabel kabupaten yang diakses.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "hdi",
+      "dimension": "human_development",
+      "name": "Indeks Pembangunan Manusia (IPM)",
+      "definition": "IPM metode 2014: rata-rata geometrik indeks kesehatan, pendidikan, dan pengeluaran.",
+      "unit": "indeks",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency",
+        "province"
+      ],
+      "methodological_changes": [
+        "2020–2023 (dan seterusnya) dihitung dengan UHH Long Form SP2020; 2013–2019 dengan UHH proyeksi SP2010 → patahan seri 2019/2020.",
+        "Versi IPM 2023 berbasis SP2010 (70,85) masih dipublikasikan BPS secara terpisah."
+      ],
+      "research_relevance": "Ukuran utama dimensi pembangunan manusia.",
+      "availability_note": "Tabel BPS Jatim per kabupaten 2013–2025; IPM LF SP2020 2026 dari tabel BPS Jatim.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "life_expectancy",
+      "dimension": "human_development",
+      "name": "Umur Harapan Hidup saat Lahir (UHH)",
+      "definition": "Rata-rata perkiraan lama hidup sejak lahir.",
+      "unit": "tahun",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Nilai 2020–2022 di tabel statis berbasis proyeksi SP2010; tidak sebanding dengan IPM 2020+ (LF SP2020)."
+      ],
+      "research_relevance": "Komponen kesehatan IPM.",
+      "availability_note": "Tabel statis 2017–2022 dibuat Juli 2023 (sebelum revisi LF SP2020).",
+      "extracted": true
+    },
+    {
+      "indicator_id": "expected_years_schooling",
+      "dimension": "human_development",
+      "name": "Harapan Lama Sekolah (HLS)",
+      "definition": "Lama sekolah yang diharapkan dirasakan anak usia 7 tahun.",
+      "unit": "tahun",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Komponen pendidikan IPM.",
+      "availability_note": "Tabel statis 2017–2022.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "mean_years_schooling",
+      "dimension": "human_development",
+      "name": "Rata-rata Lama Sekolah (RLS)",
+      "definition": "Rata-rata tahun sekolah penduduk 25 tahun ke atas.",
+      "unit": "tahun",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Komponen pendidikan IPM.",
+      "availability_note": "Tabel statis 2017–2022.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "adjusted_per_capita_expenditure",
+      "dimension": "human_development",
+      "name": "Pengeluaran per Kapita Riil Disesuaikan",
+      "definition": "Pengeluaran per kapita riil yang disesuaikan paritas daya beli.",
+      "unit": "ribu rupiah/orang/tahun",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Komponen standar hidup IPM.",
+      "availability_note": "Tabel statis 2017–2022.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "stunting_prevalence",
+      "dimension": "human_development",
+      "name": "Prevalensi Stunting",
+      "definition": "Persentase balita dengan tinggi badan menurut umur < -2 SD.",
+      "unit": "persen",
+      "source_institution": "Kemenkes (SSGI/SKI)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Gizi anak.",
+      "availability_note": "Bukan data BPS; tidak diakuisisi pada Prompt 04 (metode SSGI 2021–2022 vs SKI 2023 berbeda).",
+      "extracted": false
+    },
+    {
+      "indicator_id": "basic_service_access",
+      "dimension": "human_development",
+      "name": "Akses Layanan Dasar",
+      "definition": "Akses air minum layak, sanitasi layak, dsb.",
+      "unit": "persen",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Layanan dasar.",
+      "availability_note": "Tabel kabupaten belum ditemukan.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "grdp_growth",
+      "dimension": "economy_green",
+      "name": "Laju Pertumbuhan PDRB ADHK 2010 (termasuk migas)",
+      "definition": "Perubahan PDRB atas dasar harga konstan 2010 terhadap tahun sebelumnya.",
+      "unit": "persen",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "2024 angka sementara (*), 2025 sangat sementara (**)."
+      ],
+      "research_relevance": "Pertumbuhan ekonomi total; sangat dipengaruhi produksi migas.",
+      "availability_note": "Tabel BPS Jatim 2014–2025; dikonfirmasi siaran pers BPS Bojonegoro.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_growth_non_oil_gas",
+      "dimension": "economy_green",
+      "name": "Laju Pertumbuhan PDRB Tanpa Migas",
+      "definition": "Pertumbuhan PDRB ADHK 2010 di luar migas.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Pertumbuhan ekonomi non-migas; lebih mencerminkan ekonomi rumah tangga dan usaha lokal.",
+      "availability_note": "Siaran pers BPS Bojonegoro (PDF, Tabel 2) 2021–2025 dan tabel BPS Bojonegoro 2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_per_capita_constant",
+      "dimension": "economy_green",
+      "name": "PDRB per Kapita ADHK 2010",
+      "definition": "PDRB ADHK 2010 dibagi jumlah penduduk pertengahan tahun.",
+      "unit": "ribu rupiah",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "2024 angka sementara (*), 2025 sangat sementara (**)."
+      ],
+      "research_relevance": "Tingkat output per penduduk (termasuk migas).",
+      "availability_note": "Tabel BPS Jatim 2016–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_non_oil_gas_constant",
+      "dimension": "economy_green",
+      "name": "PDRB Tanpa Migas ADHK 2010",
+      "definition": "Nilai PDRB ADHK 2010 di luar migas.",
+      "unit": "miliar rupiah",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Ukuran ekonomi non-migas.",
+      "availability_note": "Siaran pers BPS Bojonegoro (PDF, Tabel 1) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_sector_composition",
+      "dimension": "economy_green",
+      "name": "Struktur PDRB menurut Lapangan Usaha",
+      "definition": "Distribusi PDRB menurut lapangan usaha.",
+      "unit": "persen",
+      "source_institution": "BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Ketergantungan migas, pertanian.",
+      "availability_note": "Diganti oleh indikator porsi sektor spesifik (lihat grdp_share_*).",
+      "extracted": true
+    },
+    {
+      "indicator_id": "agriculture_msme",
+      "dimension": "economy_green",
+      "name": "Indikator Pertanian dan UMKM",
+      "definition": "Produksi/NTP/jumlah UMKM.",
+      "unit": "beragam",
+      "source_institution": "BPS/Dinas",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Ekonomi rakyat.",
+      "availability_note": "Belum dicari.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "environment_waste_sanitation",
+      "dimension": "economy_green",
+      "name": "Lingkungan, Persampahan, Sanitasi",
+      "definition": "IKLH, timbulan sampah terkelola, sanitasi layak.",
+      "unit": "beragam",
+      "source_institution": "KLHK/BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Ekonomi hijau.",
+      "availability_note": "Belum ditemukan pada tingkat kabupaten.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "open_unemployment_rate",
+      "dimension": "employment",
+      "name": "Tingkat Pengangguran Terbuka (TPT), Agustus",
+      "definition": "Persentase pengangguran terhadap angkatan kerja (Sakernas Agustus).",
+      "unit": "persen",
+      "source_institution": "BPS (Sakernas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "2021: penimbang proyeksi penduduk SUPAS 2015 (catatan tabel).",
+        "Estimasi kabupaten Sakernas punya kesalahan sampling (catatan RSE 2023–2024)."
+      ],
+      "research_relevance": "Ukuran utama dimensi pengangguran.",
+      "availability_note": "Tabel BPS Jatim 2017–2025 (Agustus; Februari tidak tersedia untuk kabupaten).",
+      "extracted": true
+    },
+    {
+      "indicator_id": "labor_force_participation",
+      "dimension": "employment",
+      "name": "Tingkat Partisipasi Angkatan Kerja (TPAK), Agustus",
+      "definition": "Persentase angkatan kerja terhadap penduduk usia kerja.",
+      "unit": "persen",
+      "source_institution": "BPS (Sakernas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Sama dengan TPT."
+      ],
+      "research_relevance": "Partisipasi kerja.",
+      "availability_note": "Tabel BPS Jatim 2017–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "employment_population_ratio",
+      "dimension": "employment",
+      "name": "Rasio Penduduk Bekerja terhadap Populasi",
+      "definition": "Penduduk bekerja / penduduk usia kerja.",
+      "unit": "persen",
+      "source_institution": "BPS (Sakernas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Penyerapan tenaga kerja.",
+      "availability_note": "Tidak ditemukan sebagai tabel kabupaten.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "employment_by_sector",
+      "dimension": "employment",
+      "name": "Penduduk Bekerja menurut Lapangan Usaha",
+      "definition": "Distribusi pekerja menurut sektor.",
+      "unit": "persen",
+      "source_institution": "BPS (Sakernas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Struktur kerja.",
+      "availability_note": "Ada di Statistik Ketenagakerjaan Kabupaten (PDF); belum diekstrak.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "formal_informal_employment",
+      "dimension": "employment",
+      "name": "Pekerja Formal/Informal",
+      "definition": "Persentase pekerja informal.",
+      "unit": "persen",
+      "source_institution": "BPS (Sakernas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Kualitas pekerjaan.",
+      "availability_note": "Belum ditemukan.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "road_condition",
+      "dimension": "connectivity",
+      "name": "Panjang Jalan menurut Kondisi",
+      "definition": "Panjang jalan kabupaten berkondisi baik/sedang/rusak.",
+      "unit": "km",
+      "source_institution": "Dinas PU via BPS",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Konektivitas fisik.",
+      "availability_note": "Tabel BPS Bojonegoro hanya 2011–2013 (usang); data terbaru perlu dari Dinas PU/LKPJ.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "internet_access",
+      "dimension": "connectivity",
+      "name": "Rumah Tangga Mengakses Internet",
+      "definition": "Persentase penduduk/rumah tangga yang mengakses internet.",
+      "unit": "persen",
+      "source_institution": "BPS (Susenas)",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Konektivitas digital.",
+      "availability_note": "Belum ditemukan pada tabel kabupaten.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "service_accessibility",
+      "dimension": "connectivity",
+      "name": "Aksesibilitas Layanan / Desa",
+      "definition": "Proksi aksesibilitas (Podes).",
+      "unit": "beragam",
+      "source_institution": "BPS (Podes)",
+      "geography_levels": [
+        "village",
+        "district"
+      ],
+      "methodological_changes": [],
+      "research_relevance": "Aksesibilitas pedesaan.",
+      "availability_note": "Statistik Potensi Desa 2024 (PDF) belum diekstrak.",
+      "extracted": false
+    },
+    {
+      "indicator_id": "grdp_share_mining",
+      "dimension": "economy_green",
+      "name": "Porsi Pertambangan dan Penggalian dalam PDRB ADHB",
+      "definition": "Distribusi PDRB atas dasar harga berlaku, lapangan usaha B (termasuk migas).",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Angka 2021–2022 dari terbitan Februari 2024; 2023–2025 dari terbitan Maret 2026 (data 2023 direvisi antar terbitan)."
+      ],
+      "research_relevance": "Ketergantungan ekonomi pada sektor ekstraktif (migas).",
+      "availability_note": "Siaran pers PE (PDF, Tabel 3) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_share_non_oil_gas",
+      "dimension": "economy_green",
+      "name": "Porsi PDRB Tanpa Migas dalam PDRB ADHB",
+      "definition": "PDRB tanpa migas sebagai persen PDRB total (harga berlaku).",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Angka 2021–2022 dari terbitan Februari 2024; 2023–2025 dari terbitan Maret 2026 (data 2023 direvisi antar terbitan)."
+      ],
+      "research_relevance": "Besar ekonomi non-migas.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 3) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_share_agriculture",
+      "dimension": "economy_green",
+      "name": "Porsi Pertanian, Kehutanan dan Perikanan dalam PDRB ADHB",
+      "definition": "Distribusi PDRB harga berlaku, lapangan usaha A.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Angka 2021–2022 dari terbitan Februari 2024; 2023–2025 dari terbitan Maret 2026 (data 2023 direvisi antar terbitan)."
+      ],
+      "research_relevance": "Sektor penyerap tenaga kerja perdesaan.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 3) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_share_manufacturing",
+      "dimension": "economy_green",
+      "name": "Porsi Industri Pengolahan dalam PDRB ADHB",
+      "definition": "Distribusi PDRB harga berlaku, lapangan usaha C.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Angka 2021–2022 dari terbitan Februari 2024; 2023–2025 dari terbitan Maret 2026 (data 2023 direvisi antar terbitan)."
+      ],
+      "research_relevance": "Hilirisasi.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 3) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_share_trade",
+      "dimension": "economy_green",
+      "name": "Porsi Perdagangan Besar dan Eceran dalam PDRB ADHB",
+      "definition": "Distribusi PDRB harga berlaku, lapangan usaha G.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Angka 2021–2022 dari terbitan Februari 2024; 2023–2025 dari terbitan Maret 2026 (data 2023 direvisi antar terbitan)."
+      ],
+      "research_relevance": "Ekonomi lokal/UMKM.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 3) 2021–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_growth_agriculture",
+      "dimension": "economy_green",
+      "name": "Laju Pertumbuhan Pertanian, Kehutanan dan Perikanan (ADHK)",
+      "definition": "Pertumbuhan riil lapangan usaha A.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Hanya tersedia dari terbitan Maret 2026 untuk 2023–2025."
+      ],
+      "research_relevance": "Dinamika sektor perdesaan.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 2) 2023–2025.",
+      "extracted": true
+    },
+    {
+      "indicator_id": "grdp_growth_mining",
+      "dimension": "economy_green",
+      "name": "Laju Pertumbuhan Pertambangan dan Penggalian (ADHK)",
+      "definition": "Pertumbuhan riil lapangan usaha B.",
+      "unit": "persen",
+      "source_institution": "BPS Kabupaten Bojonegoro",
+      "geography_levels": [
+        "regency"
+      ],
+      "methodological_changes": [
+        "Hanya tersedia dari terbitan Maret 2026 untuk 2023–2025."
+      ],
+      "research_relevance": "Volatilitas ekstraktif.",
+      "availability_note": "Siaran pers PE (PDF, Tabel 2) 2023–2025.",
+      "extracted": true
+    }
+  ]
+}

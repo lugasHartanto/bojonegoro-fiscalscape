@@ -1,0 +1,2501 @@
+{
+  "generated_at": "2026-12-03T17:48:02+00:00",
+  "available_years": [
+    2023,
+    2024
+  ],
+  "rules": {
+    "version": "1.3.0",
+    "status": "draft — aturan deterministik disusun oleh agen AI (Claude) berdasarkan nomenklatur; belum ditinjau manusia; bukan bukti terverifikasi",
+    "unit": "sub kegiatan (kode 6 segmen) per unit organisasi; nilai = baris sub kegiatan Lampiran I.3 (anggaran setelah perubahan dan realisasi)",
+    "dimension_indicators": {
+      "poverty": [
+        "poverty_rate_p0",
+        "poor_population",
+        "poverty_line"
+      ],
+      "human_development": [
+        "hdi",
+        "life_expectancy",
+        "expected_years_schooling",
+        "mean_years_schooling",
+        "adjusted_per_capita_expenditure"
+      ],
+      "economy_green": [
+        "grdp_growth_non_oil_gas",
+        "grdp_non_oil_gas_constant",
+        "grdp_per_capita_constant",
+        "grdp_growth"
+      ],
+      "employment": [
+        "open_unemployment_rate",
+        "labor_force_participation"
+      ],
+      "connectivity": [
+        "road_condition"
+      ]
+    },
+    "non_dimension_categories": {
+      "support_administration": "Penunjang urusan (gaji, administrasi) — tautan sektor non-aditif",
+      "fiscal_transfer_villages": "Transfer ke desa (bantuan keuangan, bagi hasil) — penggunaan akhir tidak tercatat",
+      "contingency": "Belanja tidak terduga",
+      "other_public_services": "Layanan publik lain di luar lima dimensi",
+      "governance_other": "Tata kelola dan penunjang pemerintahan",
+      "unclassified": "Tidak terklasifikasi — perlu tinjauan"
+    }
+  },
+  "years": {
+    "2023": {
+      "fiscal_year": 2023,
+      "source": "Lampiran I.3 LRA per SKPD/PPKD 2023 (BPKAD), klasifikasi draf",
+      "summary": {
+        "fiscal_year": 2023,
+        "mapping_version": "fiscal-dimension@1.3.0",
+        "subkegiatan_classified": 3007,
+        "total_budget_lra_idr": "7920546335751.00",
+        "total_realization_idr": "6212851354849.55",
+        "exclusive_allocation": {
+          "human_development": {
+            "budget": "1601899319896.00",
+            "realization": "1340171352607.04",
+            "subkegiatan": 915,
+            "share_of_realization": "21.57%"
+          },
+          "fiscal_transfer_villages": {
+            "budget": "1569434893830.00",
+            "realization": "1285151200931.51",
+            "subkegiatan": 2,
+            "share_of_realization": "20.69%"
+          },
+          "connectivity": {
+            "budget": "1371566558136.00",
+            "realization": "1227191939070.00",
+            "subkegiatan": 50,
+            "share_of_realization": "19.75%"
+          },
+          "support_administration": {
+            "budget": "1619302077229.00",
+            "realization": "1104389122672.00",
+            "subkegiatan": 1235,
+            "share_of_realization": "17.78%"
+          },
+          "economy_green": {
+            "budget": "957916207842.00",
+            "realization": "598642660607.00",
+            "subkegiatan": 130,
+            "share_of_realization": "9.64%"
+          },
+          "unclassified": {
+            "budget": "313505531092.00",
+            "realization": "280823981961.00",
+            "subkegiatan": 17,
+            "share_of_realization": "4.52%"
+          },
+          "poverty": {
+            "budget": "188939308767.00",
+            "realization": "150522096074.00",
+            "subkegiatan": 51,
+            "share_of_realization": "2.42%"
+          },
+          "governance_other": {
+            "budget": "141417999761.00",
+            "realization": "125725267436.00",
+            "subkegiatan": 509,
+            "share_of_realization": "2.02%"
+          },
+          "other_public_services": {
+            "budget": "87393044885.00",
+            "realization": "60499034469.00",
+            "subkegiatan": 80,
+            "share_of_realization": "0.97%"
+          },
+          "contingency": {
+            "budget": "65993420313.00",
+            "realization": "37318031053.00",
+            "subkegiatan": 1,
+            "share_of_realization": "0.60%"
+          },
+          "employment": {
+            "budget": "3177974000.00",
+            "realization": "2416667969.00",
+            "subkegiatan": 17,
+            "share_of_realization": "0.04%"
+          }
+        },
+        "thematic_links_non_additive": {
+          "human_development": {
+            "realization": "2516182478003.04",
+            "subkegiatan": 1096,
+            "share_of_realization": "40.50%"
+          },
+          "connectivity": {
+            "realization": "1241664107972.00",
+            "subkegiatan": 106,
+            "share_of_realization": "19.99%"
+          },
+          "poverty": {
+            "realization": "730992698341.00",
+            "subkegiatan": 174,
+            "share_of_realization": "11.77%"
+          },
+          "economy_green": {
+            "realization": "681489974203.00",
+            "subkegiatan": 258,
+            "share_of_realization": "10.97%"
+          },
+          "employment": {
+            "realization": "82833380309.00",
+            "subkegiatan": 142,
+            "share_of_realization": "1.33%"
+          }
+        },
+        "by_confidence": {
+          "high": {
+            "realization": "4810389835996.55",
+            "subkegiatan": 2458,
+            "share_of_realization": "77.43%"
+          },
+          "medium": {
+            "realization": "1121202858234.00",
+            "subkegiatan": 526,
+            "share_of_realization": "18.05%"
+          },
+          "low": {
+            "realization": "281258660619.00",
+            "subkegiatan": 23,
+            "share_of_realization": "4.53%"
+          }
+        },
+        "fiscal_coverage": {
+          "realization_in_valid_documents_vs_regency_lra": "97.87%",
+          "realization_gap_idr": "135237531926.00",
+          "excluded_documents": [
+            {
+              "skpd": "Badan Pengelolaan Keuangan dan Aset Daerah",
+              "reason": "content duplicate of bpkad-2023-laporan_realisasi_anggaran_ppkd-perubahan-4899",
+              "jumlah_belanja_printed": [
+                "1650202109326.00",
+                "1334842361502.51"
+              ]
+            },
+            {
+              "skpd": "Badan Kepegawaian Pendidikan dan Pelatihan",
+              "reason": "5.03.5.04.0.00.01.0000 5.04.02.2.02: children [Decimal('977024745.00'), Decimal('709508930.00')] != 3538741905.00, 2919531405.00",
+              "jumlah_belanja_printed": null
+            },
+            {
+              "skpd": "Sekretariat Daerah",
+              "reason": "4.01.5.06.3.29.01.0001 4.01.01: children [Decimal('1063477981.00'), Decimal('937689630.00')] != 56704410034.00, 50657076357.00",
+              "jumlah_belanja_printed": [
+                "137181651439.00",
+                "121898853945.00"
+              ]
+            }
+          ]
+        },
+        "notes": [
+          "Alokasi eksklusif: setiap rupiah dihitung sekali pada kategori primernya; jumlah = total sub kegiatan.",
+          "Keterkaitan tematik bersifat non-aditif; jangan dijumlahkan lintas dimensi.",
+          "Nilai anggaran adalah kolom anggaran setelah perubahan pada LRA (2023: Lampiran I.3 per SKPD; 2024: Lampiran I.4 Perda Pertanggungjawaban), bukan APBD murni.",
+          "Klasifikasi adalah aturan draf (belum ditinjau manusia) dan menyatakan relevansi kebijakan, bukan dampak."
+        ]
+      },
+      "top_subkegiatan": {
+        "human_development": [
+          {
+            "subkegiatan_code": "1.02.01.2.10.01",
+            "subkegiatan_name": "Pelayanan dan Penunjang Pelayanan BLUD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.02.0000",
+            "budget_lra_idr": "377885667828.00",
+            "realization_idr": "286966863636.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02-blud",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.02.26",
+            "subkegiatan_name": "Pengelolaan Jaminan Kesehatan Masyarakat",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "205689786900.00",
+            "realization_idr": "205559043022.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.02-jkn",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.01.01",
+            "subkegiatan_name": "Pembangunan Rumah Sakit beserta Sarana dan Prasarana Pendukungnya",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "80816578933.00",
+            "realization_idr": "80637632650.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.02.2.01.29",
+            "subkegiatan_name": "Pengelolaan Dana BOS Sekolah Dasar",
+            "program_name": "PROGRAM PENGELOLAAN PENDIDIKAN",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "99014118458.00",
+            "realization_idr": "68848595870.74",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.10.01",
+            "subkegiatan_name": "Pelayanan dan Penunjang Pelayanan BLUD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.04.0000",
+            "budget_lra_idr": "77633975340.00",
+            "realization_idr": "63209238477.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02-blud",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.10.01",
+            "subkegiatan_name": "Pelayanan dan Penunjang Pelayanan BLUD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.03.0000",
+            "budget_lra_idr": "79288045433.00",
+            "realization_idr": "50145758878.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02-blud",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.01.14",
+            "subkegiatan_name": "Pengadaan Alat Kesehatan/Alat Penunjang Medik Fasilitas Pelayanan Kesehatan",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "45478659040.00",
+            "realization_idr": "44076989624.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.02.2.01.06",
+            "subkegiatan_name": "Pembangunan Sarana, Prasarana dan Utilitas Sekolah",
+            "program_name": "PROGRAM PENGELOLAAN PENDIDIKAN",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "43421133032.00",
+            "realization_idr": "41814910754.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "fiscal_transfer_villages": [
+          {
+            "subkegiatan_code": "5.02.02.2.04.08",
+            "subkegiatan_name": "Analisis Perencanaan dan Penyaluran Bantuan Keuangan",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "1543038071798.00",
+            "realization_idr": "1258996370916.51",
+            "secondary_dimensions": [],
+            "rule_id": "T01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "5.02.02.2.04.10",
+            "subkegiatan_name": "Pengelolaan Dana bagi Hasil Kabupaten/Kota",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "26396822032.00",
+            "realization_idr": "26154830015.00",
+            "secondary_dimensions": [],
+            "rule_id": "T02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "connectivity": [
+          {
+            "subkegiatan_code": "1.03.10.2.01.08",
+            "subkegiatan_name": "Rekonstruksi Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "803264789569.00",
+            "realization_idr": "777990454980.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.05",
+            "subkegiatan_name": "Pembangunan Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "125925488959.00",
+            "realization_idr": "120424585213.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.09",
+            "subkegiatan_name": "Rehabilitasi Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "83438509384.00",
+            "realization_idr": "78963059600.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.06",
+            "subkegiatan_name": "Pelebaran Jalan Menuju Standar",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "79445835948.00",
+            "realization_idr": "75261009776.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.17",
+            "subkegiatan_name": "Pelebaran Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "53311166567.00",
+            "realization_idr": "46216929210.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.18",
+            "subkegiatan_name": "Rehabilitasi Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "40846191716.00",
+            "realization_idr": "38935132420.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.16",
+            "subkegiatan_name": "Penggantian Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "26296304502.00",
+            "realization_idr": "24784804757.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.12",
+            "subkegiatan_name": "Pembangunan Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "24726352843.00",
+            "realization_idr": "23184212019.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "support_administration": [
+          {
+            "subkegiatan_code": "1.01.01.2.02.01",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "989166712199.00",
+            "realization_idr": "563092494282.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.02.01",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "93597629406.00",
+            "realization_idr": "84134779671.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.02.01",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.02.0000",
+            "budget_lra_idr": "44762636523.00",
+            "realization_idr": "36153067551.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.01.2.08.02",
+            "subkegiatan_name": "Penyediaan Jasa Komunikasi, Sumber Daya Air dan Listrik",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "30657163395.00",
+            "realization_idr": "29766897291.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.01.2.15.01",
+            "subkegiatan_name": "Penyelenggaraan Administrasi Keuangan DPRD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "28265989177.00",
+            "realization_idr": "26943075507.00",
+            "secondary_dimensions": [],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.01.2.08.04",
+            "subkegiatan_name": "Penyediaan Jasa Pelayanan Umum Kantor",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "43175328700.00",
+            "realization_idr": "21527101450.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "3.27.01.2.02.01",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "2.09.3.27.0.00.01.0000",
+            "budget_lra_idr": "20635805946.00",
+            "realization_idr": "18498106155.00",
+            "secondary_dimensions": [
+              "economy_green"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.01.2.08.04",
+            "subkegiatan_name": "Penyediaan Jasa Pelayanan Umum Kantor",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "16470500000.00",
+            "realization_idr": "16435562100.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "economy_green": [
+          {
+            "subkegiatan_code": "1.03.06.2.01.05",
+            "subkegiatan_name": "Pembangunan Sistem Drainase Perkotaan",
+            "program_name": "PROGRAM PENGELOLAAN DAN PENGEMBANGAN SISTEM DRAINASE",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "220529892500.00",
+            "realization_idr": "197631487700.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.03-sanitasi",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.01.05",
+            "subkegiatan_name": "Pembangunan Bendungan",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "360834925100.00",
+            "realization_idr": "115189782441.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.01.10",
+            "subkegiatan_name": "Pembangunan Bangunan Perkuatan Tebing",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "56310296000.00",
+            "realization_idr": "48637605146.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.01.13",
+            "subkegiatan_name": "Pembangunan Stasiun Pompa Banjir",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "44821490050.00",
+            "realization_idr": "37201079494.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "3.27.03.2.02.03",
+            "subkegiatan_name": "Pembangunan, Rehabilitasi dan Pemeliharaan Jalan Usaha Tani",
+            "program_name": "PROGRAM PENYEDIAAN DAN PENGEMBANGAN PRASARANA PERTANIAN",
+            "organization_unit": "2.09.3.27.0.00.01.0000",
+            "budget_lra_idr": "22734256000.00",
+            "realization_idr": "22213131205.00",
+            "secondary_dimensions": [
+              "poverty",
+              "employment"
+            ],
+            "rule_id": "D-3.27",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.02.02",
+            "subkegiatan_name": "Pembangunan Jaringan Irigasi Permukaan",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "19319090600.00",
+            "realization_idr": "19210198131.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.05.2.01.06",
+            "subkegiatan_name": "Pembangunan/Penyediaan Sub Sistem Pengolahan Setempat",
+            "program_name": "PROGRAM PENGELOLAAN DAN PENGEMBANGAN SISTEM AIR LIMBAH",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "15745473436.00",
+            "realization_idr": "14533238688.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.03-sanitasi",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.02.27",
+            "subkegiatan_name": "Operasional Unit Pengelola Irigasi",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "23049669969.00",
+            "realization_idr": "14366459569.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "unclassified": [
+          {
+            "subkegiatan_code": "1.03.08.2.01.02",
+            "subkegiatan_name": "Perencanaan, Pembangunan, Pengawasan, dan Pemanfaatan Bangunan Gedung Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "221391284011.00",
+            "realization_idr": "210431788404.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.07.2.01.01",
+            "subkegiatan_name": "Pembangunan dan Pengembangan Infrastruktur Kawasan Permukiman di Kawasan Strategis Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN PERMUKIMAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "41918774800.00",
+            "realization_idr": "27324445940.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.09.2.01.03",
+            "subkegiatan_name": "Penataan Bangunan dan Lingkungan",
+            "program_name": "PROGRAM PENATAAN BANGUNAN DAN LINGKUNGANNYA",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "21231301400.00",
+            "realization_idr": "16908309727.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.08.2.01.12",
+            "subkegiatan_name": "Rehabilitasi, Renovasi dan Ubahsuai Bangunan Gedung untuk Kepentingan Strategis Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "15454886581.00",
+            "realization_idr": "14662396393.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.12.2.01.02",
+            "subkegiatan_name": "Pelaksanaan Persetujuan Substansi, Evaluasi, Konsultasi Evaluasi dan Penetapan RRTR Kabupaten/Kota",
+            "program_name": "PROGRAM PENYELENGGARAAN PENATAAN RUANG",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "3802373500.00",
+            "realization_idr": "3694285499.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.07.2.01.02",
+            "subkegiatan_name": "Pemanfaatan dan Pemeliharaan Infrastruktur Kawasan Permukiman di Kawasan Strategis Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN PERMUKIMAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "3977523550.00",
+            "realization_idr": "3578630647.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.11.2.04.03",
+            "subkegiatan_name": "Pengawasan dan Evaluasi Tertib Usaha, Tertib Penyelenggaraan, dan Tertib Pemanfaatan Jasa Konstruksi",
+            "program_name": "PROGRAM PENGEMBANGAN JASA KONSTRUKSI",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "2871949300.00",
+            "realization_idr": "2389194660.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.11.2.01.06",
+            "subkegiatan_name": "Fasilitasi Sertifikasi Tenaga Terampil Konstruksi",
+            "program_name": "PROGRAM PENGEMBANGAN JASA KONSTRUKSI",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "744471390.00",
+            "realization_idr": "655936044.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          }
+        ],
+        "poverty": [
+          {
+            "subkegiatan_code": "1.04.03.2.03.02",
+            "subkegiatan_name": "Perbaikan Rumah Tidak Layak Huni",
+            "program_name": "PROGRAM KAWASAN PERMUKIMAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "83891469800.00",
+            "realization_idr": "80366200396.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.04-rtlh",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.05.2.02.02",
+            "subkegiatan_name": "Pengelolaan Data Fakir Miskin Cakupan Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "78442341480.00",
+            "realization_idr": "45568038869.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.05.2.01.01",
+            "subkegiatan_name": "Penjangkauan Anak-Anak Terlantar",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "13072301900.00",
+            "realization_idr": "12557274600.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.06.2.01.04",
+            "subkegiatan_name": "Penanganan Khusus bagi Kelompok Rentan",
+            "program_name": "PROGRAM PENANGANAN BENCANA",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "2703737800.00",
+            "realization_idr": "2638343100.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.04.2.01.05",
+            "subkegiatan_name": "Pemberian Bimbingan Fisik, Mental, Spiritual, dan Sosial",
+            "program_name": "PROGRAM REHABILITASI SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "2405254500.00",
+            "realization_idr": "2328796051.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.02.2.03.02",
+            "subkegiatan_name": "Peningkatan Kemampuan Potensi Tenaga Kesejahteraan Sosial Kecamatan Kewenangan Kabupaten/Kota",
+            "program_name": "PROGRAM PEMBERDAYAAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "1030077000.00",
+            "realization_idr": "946689480.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.05.2.01.05",
+            "subkegiatan_name": "Fasilitasi Pengembangan Usaha Ekonomi Masyarakat dan Pemerintah Desa dalam Meningkatkan Pendapatan Asli Desa",
+            "program_name": "PROGRAM PEMBERDAYAAN LEMBAGA KEMASYARAKATAN, LEMBAGA ADAT DAN MASYARAKAT HUKUM ADAT",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "942072100.00",
+            "realization_idr": "879776550.00",
+            "secondary_dimensions": [
+              "employment"
+            ],
+            "rule_id": "D-2.13",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.05.2.02.03",
+            "subkegiatan_name": "Fasilitasi Bantuan Sosial Kesejahteraan Keluarga",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "727554518.00",
+            "realization_idr": "691953900.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "governance_other": [
+          {
+            "subkegiatan_code": "8.01.03.2.01.03",
+            "subkegiatan_name": "Pelaksanaan Kebijakan di Bidang Pendidikan Politik, Etika Budaya Politik, Peningkatan Demokrasi, Fasilitasi Kelembagaan Pemerintahan, Perwakilan dan Partai Politik, Pemilihan Umum/Pemilihan Umum Kepala Daerah, serta Pemantauan Situasi Politik di Daerah",
+            "program_name": "PROGRAM PENINGKATAN PERAN PARTAI POLITIK DAN LEMBAGA PENDIDIKAN MELALUI PENDIDIKAN POLITIK DAN PENGEMBANGAN ETIKA SERTA BUDAYA POLITIK",
+            "organization_unit": "8.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "48451149269.00",
+            "realization_idr": "47831833969.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.02.2.08.01",
+            "subkegiatan_name": "Koordinasi dan Konsultasi Pelaksanaan Tugas DPRD",
+            "program_name": "PROGRAM DUKUNGAN PELAKSANAAN TUGAS DAN FUNGSI DPRD",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "13185812884.00",
+            "realization_idr": "11212695508.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "7.01.03.2.02.03",
+            "subkegiatan_name": "Pemberdayaan Masyarakat di Kelurahan",
+            "program_name": "PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN KELURAHAN",
+            "organization_unit": "7.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "9694747795.00",
+            "realization_idr": "8601103816.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-7.01",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "7.01.03.2.02.02",
+            "subkegiatan_name": "Pembangunan Sarana dan Prasarana Kelurahan",
+            "program_name": "PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN KELURAHAN",
+            "organization_unit": "7.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "5997213390.00",
+            "realization_idr": "5470460203.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-7.01",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.04.2.01.05",
+            "subkegiatan_name": "Pembinaan Peningkatan Kapasitas Aparatur Pemerintah Desa",
+            "program_name": "PROGRAM ADMINISTRASI PEMERINTAHAN DESA",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "5353829000.00",
+            "realization_idr": "5228747885.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-2.13-admin",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.04.2.01.04",
+            "subkegiatan_name": "Fasilitasi Pengelolaan Keuangan Desa",
+            "program_name": "PROGRAM ADMINISTRASI PEMERINTAHAN DESA",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "3006020300.00",
+            "realization_idr": "2689537650.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-2.13-admin",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.02.2.05.03",
+            "subkegiatan_name": "Pelaksanaan Reses",
+            "program_name": "PROGRAM DUKUNGAN PELAKSANAAN TUGAS DAN FUNGSI DPRD",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "2625667403.00",
+            "realization_idr": "2330642450.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.02.2.08.04",
+            "subkegiatan_name": "Fasilitasi Tugas Pimpinan DPRD",
+            "program_name": "PROGRAM DUKUNGAN PELAKSANAAN TUGAS DAN FUNGSI DPRD",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "4164125000.00",
+            "realization_idr": "1704920590.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "other_public_services": [
+          {
+            "subkegiatan_code": "2.19.03.2.03.03",
+            "subkegiatan_name": "Pembinaan dan Pengembangan Atlet Berprestasi Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN KAPASITAS DAYA SAING KEOLAHRAGAAN",
+            "organization_unit": "2.19.0.00.0.00.01.0000",
+            "budget_lra_idr": "23848751400.00",
+            "realization_idr": "18272585166.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "O-2.19",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.10.04.2.01.01",
+            "subkegiatan_name": "Inventarisasi Sengketa, Konflik, dan Perkara Pertanahan dalam 1 (satu) Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENYELESAIAN SENGKETA TANAH GARAPAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "20777616000.00",
+            "realization_idr": "6956693300.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-2.10",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.02.2.01.02",
+            "subkegiatan_name": "Penindakan Atas Gangguan Ketenteraman dan Ketertiban Umum berdasarkan Perda dan Perkada Melalui Penertiban dan Penanganan Unjuk Rasa dan Kerusuhan Massa",
+            "program_name": "PROGRAM PENINGKATAN KETENTERAMAN DAN KETERTIBAN UMUM",
+            "organization_unit": "1.05.0.00.0.00.02.0000",
+            "budget_lra_idr": "5078140092.00",
+            "realization_idr": "5012393586.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.04.2.01.02",
+            "subkegiatan_name": "Pemadaman dan Pengendalian Kebakaran dalam Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENCEGAHAN, PENANGGULANGAN, PENYELAMATAN KEBAKARAN DAN PENYELAMATAN NON KEBAKARAN",
+            "organization_unit": "1.05.0.00.0.00.04.0000",
+            "budget_lra_idr": "4561165850.00",
+            "realization_idr": "4528967810.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.12.04.2.03.03",
+            "subkegiatan_name": "Fasilitasi Terkait Pengelolaan Informasi Administrasi Kependudukan",
+            "program_name": "PROGRAM PENGELOLAAN INFORMASI ADMINISTRASI KEPENDUDUKAN",
+            "organization_unit": "2.12.0.00.0.00.01.0000",
+            "budget_lra_idr": "2809098590.00",
+            "realization_idr": "2768690971.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-2.12",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.19.03.2.02.01",
+            "subkegiatan_name": "Penyelenggaraan Kejuaraan Olahraga Multi Event dan Single Event Tingkat Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN KAPASITAS DAYA SAING KEOLAHRAGAAN",
+            "organization_unit": "2.19.0.00.0.00.01.0000",
+            "budget_lra_idr": "2373800000.00",
+            "realization_idr": "2163313500.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "O-2.19",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.22.02.2.01.02",
+            "subkegiatan_name": "Pembinaan Sumber Daya Manusia, Lembaga, dan Pranata Kebudayaan",
+            "program_name": "PROGRAM PENGEMBANGAN KEBUDAYAAN",
+            "organization_unit": "2.22.3.26.0.00.01.0000",
+            "budget_lra_idr": "2165656850.00",
+            "realization_idr": "2097034350.00",
+            "secondary_dimensions": [
+              "economy_green"
+            ],
+            "rule_id": "O-2.22",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 1
+          },
+          {
+            "subkegiatan_code": "1.05.02.2.01.06",
+            "subkegiatan_name": "Kerja Sama antar Lembaga dan Kemitraan dalam Teknik Pencegahan dan Penanganan Gangguan Ketentraman dan Ketertiban Umum",
+            "program_name": "PROGRAM PENINGKATAN KETENTERAMAN DAN KETERTIBAN UMUM",
+            "organization_unit": "1.05.0.00.0.00.02.0000",
+            "budget_lra_idr": "2130200000.00",
+            "realization_idr": "1968109950.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "contingency": [
+          {
+            "subkegiatan_code": "5.02.02.2.04.09",
+            "subkegiatan_name": "Pengelolaan Dana Darurat dan Mendesak",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "65993420313.00",
+            "realization_idr": "37318031053.00",
+            "secondary_dimensions": [],
+            "rule_id": "T03",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "employment": [
+          {
+            "subkegiatan_code": "2.07.03.2.01.01",
+            "subkegiatan_name": "Proses Pelaksanaan Pendidikan dan Pelatihan Keterampilan bagi Pencari Kerja berdasarkan Klaster Kompetensi",
+            "program_name": "PROGRAM PELATIHAN KERJA DAN PRODUKTIVITAS TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "1755342750.00",
+            "realization_idr": "1684676594.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.05.2.02.05",
+            "subkegiatan_name": "Pengembangan Pelaksanaan Jaminan Sosial Tenaga Kerja dan Fasilitas Kesejahteraan Pekerja",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "1106788400.00",
+            "realization_idr": "472662000.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.03.03",
+            "subkegiatan_name": "Job Fair/Bursa Kerja",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "83926550.00",
+            "realization_idr": "82175195.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.05.2.01.03",
+            "subkegiatan_name": "Penyelenggaraan Pendataan dan Informasi Sarana Hubungan Industrial dan Jaminan Sosial Tenaga Kerja serta Pengupahan",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "59700000.00",
+            "realization_idr": "58439500.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.01.02",
+            "subkegiatan_name": "Pelayanan antar Kerja",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "20233300.00",
+            "realization_idr": "19583000.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.05.2.01.02",
+            "subkegiatan_name": "Pendaftaran Perjanjian Kerja Sama bagi Perusahaan",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "19484000.00",
+            "realization_idr": "17963000.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.01.01",
+            "subkegiatan_name": "Penyediaan Sumber Daya Pelayanan antar Kerja",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "17640150.00",
+            "realization_idr": "17239500.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.05.2.02.01",
+            "subkegiatan_name": "Pencegahan Perselisihan Hubungan Industrial, Mogok Kerja, dan Penutupan Perusahaan yang Berakibat/Berdampak pada Kepentingan di 1 (Satu) Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "14410000.00",
+            "realization_idr": "14405500.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ]
+      },
+      "warnings": [
+        "Klasifikasi adalah aturan draf yang disusun agen AI dari nomenklatur Permendagri 90/2019 dan belum ditinjau manusia.",
+        "Klasifikasi menyatakan relevansi program terhadap dimensi, bukan dampak belanja terhadap indikator.",
+        "Transfer ke desa (20,69%) tidak diatribusikan ke dimensi; penggunaan akhirnya tercatat di APBDes (lapis terpisah).",
+        "Cakupan 97,87% realisasi LRA kabupaten; dua dokumen SKPD ditolak validasi.",
+        "Total DJPK 2023 masih berstatus FAIL (Kasus A); rincian ini berbasis LRA BPKAD."
+      ]
+    },
+    "2024": {
+      "fiscal_year": 2024,
+      "source": "Perda 10/2025 Pertanggungjawaban APBD 2024, Lampiran I.4 (BPKAD), klasifikasi draf",
+      "summary": {
+        "fiscal_year": 2024,
+        "mapping_version": "fiscal-dimension@1.3.0",
+        "subkegiatan_classified": 3034,
+        "total_budget_lra_idr": "8205546834505.00",
+        "total_realization_idr": "6577053968158.55",
+        "exclusive_allocation": {
+          "human_development": {
+            "budget": "1807595783993.00",
+            "realization": "1542324176952.90",
+            "subkegiatan": 749,
+            "share_of_realization": "23.45%"
+          },
+          "support_administration": {
+            "budget": "1821278574665.00",
+            "realization": "1450442299498.00",
+            "subkegiatan": 1349,
+            "share_of_realization": "22.05%"
+          },
+          "fiscal_transfer_villages": {
+            "budget": "1539771032148.00",
+            "realization": "1039756450943.67",
+            "subkegiatan": 2,
+            "share_of_realization": "15.81%"
+          },
+          "economy_green": {
+            "budget": "1055902476377.00",
+            "realization": "882165775541.50",
+            "subkegiatan": 128,
+            "share_of_realization": "13.41%"
+          },
+          "connectivity": {
+            "budget": "956488553582.00",
+            "realization": "745890878927.60",
+            "subkegiatan": 44,
+            "share_of_realization": "11.34%"
+          },
+          "poverty": {
+            "budget": "330997433340.00",
+            "realization": "312830356699.00",
+            "subkegiatan": 57,
+            "share_of_realization": "4.76%"
+          },
+          "governance_other": {
+            "budget": "274951805698.00",
+            "realization": "235741458514.00",
+            "subkegiatan": 584,
+            "share_of_realization": "3.58%"
+          },
+          "unclassified": {
+            "budget": "230119604249.00",
+            "realization": "217150732194.88",
+            "subkegiatan": 16,
+            "share_of_realization": "3.30%"
+          },
+          "other_public_services": {
+            "budget": "123342037546.00",
+            "realization": "100795094762.00",
+            "subkegiatan": 85,
+            "share_of_realization": "1.53%"
+          },
+          "contingency": {
+            "budget": "43520454015.00",
+            "realization": "31691434200.00",
+            "subkegiatan": 1,
+            "share_of_realization": "0.48%"
+          },
+          "employment": {
+            "budget": "21579078892.00",
+            "realization": "18265309925.00",
+            "subkegiatan": 19,
+            "share_of_realization": "0.28%"
+          }
+        },
+        "thematic_links_non_additive": {
+          "human_development": {
+            "realization": "3156345045556.30",
+            "subkegiatan": 937,
+            "share_of_realization": "47.99%"
+          },
+          "economy_green": {
+            "realization": "1134035347202.72",
+            "subkegiatan": 249,
+            "share_of_realization": "17.24%"
+          },
+          "poverty": {
+            "realization": "1102813226973.71",
+            "subkegiatan": 179,
+            "share_of_realization": "16.77%"
+          },
+          "connectivity": {
+            "realization": "768359095958.60",
+            "subkegiatan": 102,
+            "share_of_realization": "11.68%"
+          },
+          "employment": {
+            "realization": "160519589163.39",
+            "subkegiatan": 142,
+            "share_of_realization": "2.44%"
+          }
+        },
+        "by_confidence": {
+          "high": {
+            "realization": "4685570696271.34",
+            "subkegiatan": 2455,
+            "share_of_realization": "71.24%"
+          },
+          "medium": {
+            "realization": "1668006722702.33",
+            "subkegiatan": 557,
+            "share_of_realization": "25.36%"
+          },
+          "low": {
+            "realization": "223476549184.88",
+            "subkegiatan": 22,
+            "share_of_realization": "3.40%"
+          }
+        },
+        "fiscal_coverage": {
+          "realization_in_valid_documents_vs_regency_lra": "99.99%",
+          "realization_gap_idr": "403142250.00",
+          "excluded_documents": [],
+          "hierarchy_errors": [
+            "('kegiatan', '8.01.0.00.0.00.01.0000', '8.01.06.2.01') budget: parent 816121900.00 != children 142081600.00",
+            "('kegiatan', '8.01.0.00.0.00.01.0000', '8.01.06.2.01') realization: parent 481724950.00 != children 78582700.00"
+          ],
+          "pages_without_text_layer": [
+            543,
+            544,
+            546,
+            547
+          ]
+        },
+        "notes": [
+          "Alokasi eksklusif: setiap rupiah dihitung sekali pada kategori primernya; jumlah = total sub kegiatan.",
+          "Keterkaitan tematik bersifat non-aditif; jangan dijumlahkan lintas dimensi.",
+          "Nilai anggaran adalah kolom anggaran setelah perubahan pada LRA (2023: Lampiran I.3 per SKPD; 2024: Lampiran I.4 Perda Pertanggungjawaban), bukan APBD murni.",
+          "Klasifikasi adalah aturan draf (belum ditinjau manusia) dan menyatakan relevansi kebijakan, bukan dampak."
+        ]
+      },
+      "top_subkegiatan": {
+        "human_development": [
+          {
+            "subkegiatan_code": "1.02.01.2.10.0001",
+            "subkegiatan_name": "Pelayanan dan Penunjang Pelayanan BLUD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.01.0001",
+            "budget_lra_idr": "346660267798.00",
+            "realization_idr": "280060512158.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02-blud",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.02.0026",
+            "subkegiatan_name": "Pengelolaan Jaminan Kesehatan Masyarakat",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "209940326910.00",
+            "realization_idr": "209913757900.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.02-jkn",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.03.2.01.0032",
+            "subkegiatan_name": "Perluasan Sistem Penyediaan Air Minum (SPAM) Jaringan Perpipaan",
+            "program_name": "PROGRAM PENGELOLAAN DAN PENGEMBANGAN SISTEM PENYEDIAAN AIR MINUM",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "186411808290.00",
+            "realization_idr": "175928558811.22",
+            "secondary_dimensions": [
+              "economy_green"
+            ],
+            "rule_id": "D-1.03-airminum",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.01.0001",
+            "subkegiatan_name": "Pembangunan Rumah Sakit beserta Sarana dan Prasarana Pendukungnya",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "139375389315.00",
+            "realization_idr": "126748457662.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.10.0001",
+            "subkegiatan_name": "Pelayanan dan Penunjang Pelayanan BLUD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.01.0003",
+            "budget_lra_idr": "89805414682.00",
+            "realization_idr": "73862700045.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02-blud",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.02.2.01.0029",
+            "subkegiatan_name": "Pengelolaan Dana BOS Sekolah Dasar",
+            "program_name": "PROGRAM PENGELOLAAN PENDIDIKAN",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "98402354622.00",
+            "realization_idr": "66641457146.89",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.02.2.01.0014",
+            "subkegiatan_name": "Pengadaan Alat Kesehatan/Alat Penunjang Medik Fasilitas Pelayanan Kesehatan",
+            "program_name": "PROGRAM PEMENUHAN UPAYA KESEHATAN PERORANGAN DAN UPAYA KESEHATAN MASYARAKAT",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "44227325313.00",
+            "realization_idr": "43783665749.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.02.2.01.0051",
+            "subkegiatan_name": "Rehabilitasi Sedang/Berat Ruang Kelas Sekolah",
+            "program_name": "PROGRAM PENGELOLAAN PENDIDIKAN",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "42963869980.00",
+            "realization_idr": "39968558160.92",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "support_administration": [
+          {
+            "subkegiatan_code": "1.01.01.2.02.0001",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "937810514264.00",
+            "realization_idr": "703715976288.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.02.0001",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "120487021708.00",
+            "realization_idr": "112952078349.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.02.01.2.02.0001",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.02.0.00.0.00.01.0001",
+            "budget_lra_idr": "46408218988.00",
+            "realization_idr": "40971836150.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.01.2.08.0002",
+            "subkegiatan_name": "Penyediaan Jasa Komunikasi, Sumber Daya Air dan Listrik",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "36288520013.00",
+            "realization_idr": "31664852944.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.01.2.15.0001",
+            "subkegiatan_name": "Penyelenggaraan Administrasi Keuangan DPRD",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "29579032978.00",
+            "realization_idr": "26697618970.00",
+            "secondary_dimensions": [],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "3.27.01.2.02.0001",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "2.09.3.27.0.00.01.0000",
+            "budget_lra_idr": "31981465743.00",
+            "realization_idr": "24442698664.00",
+            "secondary_dimensions": [
+              "economy_green"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.01.01.2.02.0001",
+            "subkegiatan_name": "Penyediaan Gaji dan Tunjangan ASN",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "4.01.5.06.3.29.01.0008",
+            "budget_lra_idr": "25887748880.00",
+            "realization_idr": "23714665283.00",
+            "secondary_dimensions": [],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.01.01.2.08.0004",
+            "subkegiatan_name": "Penyediaan Jasa Pelayanan Umum Kantor",
+            "program_name": "PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH KABUPATEN/KOTA",
+            "organization_unit": "1.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "36989154700.00",
+            "realization_idr": "22661128875.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "S01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "fiscal_transfer_villages": [
+          {
+            "subkegiatan_code": "5.02.02.2.04.0008",
+            "subkegiatan_name": "Analisis Perencanaan dan Penyaluran Bantuan Keuangan",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "1513643572557.00",
+            "realization_idr": "1013795293715.67",
+            "secondary_dimensions": [],
+            "rule_id": "T01",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "5.02.02.2.04.0010",
+            "subkegiatan_name": "Pengelolaan Dana bagi Hasil Kabupaten/Kota",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "26127459591.00",
+            "realization_idr": "25961157228.00",
+            "secondary_dimensions": [],
+            "rule_id": "T02",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "economy_green": [
+          {
+            "subkegiatan_code": "1.03.02.2.01.0111",
+            "subkegiatan_name": "Pembangunan Bendungan",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "338108069044.00",
+            "realization_idr": "247969891695.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.06.2.01.0012",
+            "subkegiatan_name": "Pembangunan Sistem Drainase Lingkungan",
+            "program_name": "PROGRAM PENGELOLAAN DAN PENGEMBANGAN SISTEM DRAINASE",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "195365098585.00",
+            "realization_idr": "190521708460.40",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.03-sanitasi",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.01.0109",
+            "subkegiatan_name": "Pembangunan Bangunan Perkuatan Tebing",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "105705949600.00",
+            "realization_idr": "95171123267.14",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.05.2.01.0039",
+            "subkegiatan_name": "Penyediaan Sub Sistem Pengolahan Air Limbah Domestik (SPALD) Setempat",
+            "program_name": "PROGRAM PENGELOLAAN DAN PENGEMBANGAN SISTEM AIR LIMBAH",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "70040332000.00",
+            "realization_idr": "63120989075.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.03-sanitasi",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.02.0002",
+            "subkegiatan_name": "Pembangunan Jaringan Irigasi Permukaan",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "40552014452.00",
+            "realization_idr": "37406596722.35",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "3.27.03.2.02.0003",
+            "subkegiatan_name": "Pembangunan, Rehabilitasi dan Pemeliharaan Jalan Usaha Tani",
+            "program_name": "PROGRAM PENYEDIAAN DAN PENGEMBANGAN PRASARANA PERTANIAN",
+            "organization_unit": "2.09.3.27.0.00.01.0000",
+            "budget_lra_idr": "36528256200.00",
+            "realization_idr": "35589224050.00",
+            "secondary_dimensions": [
+              "poverty",
+              "employment"
+            ],
+            "rule_id": "D-3.27",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.02.2.01.0031",
+            "subkegiatan_name": "Rehabilitasi Check Dam",
+            "program_name": "PROGRAM PENGELOLAAN SUMBER DAYA AIR (SDA)",
+            "organization_unit": "1.03.0.00.0.00.02.0000",
+            "budget_lra_idr": "25114595513.00",
+            "realization_idr": "24113095259.22",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-1.03-sda",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "3.26.02.2.03.0003",
+            "subkegiatan_name": "Pengembangan Destinasi Pariwisata Kabupaten/Kota",
+            "program_name": "PROGRAM PENINGKATAN DAYA TARIK DESTINASI PARIWISATA",
+            "organization_unit": "2.22.3.26.0.00.01.0000",
+            "budget_lra_idr": "26635670175.00",
+            "realization_idr": "17682504184.00",
+            "secondary_dimensions": [
+              "employment"
+            ],
+            "rule_id": "D-3.26",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "connectivity": [
+          {
+            "subkegiatan_code": "1.03.10.2.01.0033",
+            "subkegiatan_name": "Rekonstruksi Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "377771138000.00",
+            "realization_idr": "315262353515.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0032",
+            "subkegiatan_name": "Pembangunan Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "140691611410.00",
+            "realization_idr": "133067049686.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0044",
+            "subkegiatan_name": "Rehabilitasi Jalan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "92970800000.00",
+            "realization_idr": "66119270780.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0048",
+            "subkegiatan_name": "Pelebaran Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "67059846543.00",
+            "realization_idr": "57107540712.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0039",
+            "subkegiatan_name": "Rehabilitasi Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "47521486825.00",
+            "realization_idr": "42406858153.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0029",
+            "subkegiatan_name": "Penyusunan Rencana, Kebijakan, Strategi dan Teknis Pengembangan Jaringan Jalan serta Perencanaan Teknis Penyelenggaraan Jalan dan Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "100395175032.00",
+            "realization_idr": "30377679114.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.10.2.01.0031",
+            "subkegiatan_name": "Penggantian Jembatan",
+            "program_name": "PROGRAM PENYELENGGARAAN JALAN",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "35744180692.00",
+            "realization_idr": "28935454797.60",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-jalan",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.15.02.2.06.0016",
+            "subkegiatan_name": "Pengadaan dan Pemasangan Perlengkapan Jalan dalam rangka Manajemen dan Rekayasa Lalu Lintas",
+            "program_name": "PROGRAM PENYELENGGARAAN LALU LINTAS DAN ANGKUTAN JALAN (LLAJ)",
+            "organization_unit": "2.15.0.00.0.00.01.0000",
+            "budget_lra_idr": "22659513300.00",
+            "realization_idr": "21591510086.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-2.15",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "poverty": [
+          {
+            "subkegiatan_code": "1.06.05.2.02.0002",
+            "subkegiatan_name": "Pengelolaan Data Fakir Miskin Cakupan Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "84286075123.00",
+            "realization_idr": "75939056790.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.05.2.01.0002",
+            "subkegiatan_name": "Penyediaan Prasarana, Sarana, dan Utilitas Umum di Perumahan untuk Menunjang Fungsi Hunian",
+            "program_name": "PROGRAM PENINGKATAN PRASARANA, SARANA DAN UTILITAS UMUM (PSU)",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "72459618176.00",
+            "realization_idr": "71028374024.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.04-rtlh",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.05.2.01.0008",
+            "subkegiatan_name": "Operasional dan Pemeliharaan Prasarana, Sarana, dan Utilitas Umum di Perumahan",
+            "program_name": "PROGRAM PENINGKATAN PRASARANA, SARANA DAN UTILITAS UMUM (PSU)",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "69982256583.00",
+            "realization_idr": "69673825588.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.04-rtlh",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.03.2.03.0002",
+            "subkegiatan_name": "Perbaikan Rumah Tidak Layak Huni",
+            "program_name": "PROGRAM KAWASAN PERMUKIMAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "41041616930.00",
+            "realization_idr": "39009864257.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.04-rtlh",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.05.2.02.0004",
+            "subkegiatan_name": "Fasilitasi Bantuan Pengembangan Ekonomi Masyarakat",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "22615499000.00",
+            "realization_idr": "21011696000.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.05.2.01.0001",
+            "subkegiatan_name": "Penjangkauan Anak-Anak Terlantar",
+            "program_name": "PROGRAM PERLINDUNGAN DAN JAMINAN SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "12854450000.00",
+            "realization_idr": "12606286000.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.06.04.2.01.0005",
+            "subkegiatan_name": "Pemberian Bimbingan Fisik, Mental, Spiritual, dan Sosial",
+            "program_name": "PROGRAM REHABILITASI SOSIAL",
+            "organization_unit": "1.06.0.00.0.00.01.0000",
+            "budget_lra_idr": "6322948400.00",
+            "realization_idr": "6039398110.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.06",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.04.03.2.03.0003",
+            "subkegiatan_name": "Kerja Sama Perbaikan Rumah Tidak Layak Huni Beserta PSU",
+            "program_name": "PROGRAM KAWASAN PERMUKIMAN",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "6310147000.00",
+            "realization_idr": "4946594000.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "D-1.04-rtlh",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "governance_other": [
+          {
+            "subkegiatan_code": "8.01.03.2.01.0003",
+            "subkegiatan_name": "Pelaksanaan Kebijakan di Bidang Pendidikan Politik, Etika Budaya Politik, Peningkatan Demokrasi, Fasilitasi Kelembagaan Pemerintahan, Perwakilan dan Partai Politik, Pemilihan Umum/Pemilihan Umum Kepala Daerah, serta Pemantauan Situasi Politik di Daerah",
+            "program_name": "PROGRAM PENINGKATAN PERAN PARTAI POLITIK DAN LEMBAGA PENDIDIKAN MELALUI PENDIDIKAN POLITIK DAN PENGEMBANGAN ETIKA SERTA BUDAYA POLITIK",
+            "organization_unit": "8.01.0.00.0.00.01.0000",
+            "budget_lra_idr": "72282751154.00",
+            "realization_idr": "68222311697.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.01.02.2.02.0001",
+            "subkegiatan_name": "Fasilitasi Pengelolaan Bina Mental Spiritual",
+            "program_name": "PROGRAM PEMERINTAHAN DAN KESEJAHTERAAN RAKYAT",
+            "organization_unit": "4.01.5.06.3.29.01.0010",
+            "budget_lra_idr": "44021880400.00",
+            "realization_idr": "40316149866.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.02.2.08.0001",
+            "subkegiatan_name": "Koordinasi dan Konsultasi Pelaksanaan Tugas DPRD",
+            "program_name": "PROGRAM DUKUNGAN PELAKSANAAN TUGAS DAN FUNGSI DPRD",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "25528395345.00",
+            "realization_idr": "16995583144.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.01.02.2.02.0002",
+            "subkegiatan_name": "Pelaksanaan Kebijakan, Evaluasi, dan Capaian Kinerja Terkait Kesejahteraan Sosial",
+            "program_name": "PROGRAM PEMERINTAHAN DAN KESEJAHTERAAN RAKYAT",
+            "organization_unit": "4.01.5.06.3.29.01.0010",
+            "budget_lra_idr": "12239978400.00",
+            "realization_idr": "11688306250.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.04.2.01.0005",
+            "subkegiatan_name": "Pembinaan Peningkatan Kapasitas Aparatur Pemerintah Desa",
+            "program_name": "PROGRAM ADMINISTRASI PEMERINTAHAN DESA",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "6255287100.00",
+            "realization_idr": "5856708400.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-2.13-admin",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "4.02.02.2.08.0004",
+            "subkegiatan_name": "Fasilitasi Tugas Pimpinan DPRD",
+            "program_name": "PROGRAM DUKUNGAN PELAKSANAAN TUGAS DAN FUNGSI DPRD",
+            "organization_unit": "4.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "7050750780.00",
+            "realization_idr": "4128081954.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.13.04.2.01.0004",
+            "subkegiatan_name": "Fasilitasi Pengelolaan Keuangan Desa",
+            "program_name": "PROGRAM ADMINISTRASI PEMERINTAHAN DESA",
+            "organization_unit": "2.13.0.00.0.00.01.0000",
+            "budget_lra_idr": "3080388173.00",
+            "realization_idr": "2734786573.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-2.13-admin",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "5.04.02.2.02.0007",
+            "subkegiatan_name": "Penyelenggaraan Pengembangan Kompetensi bagi Pimpinan Daerah, Jabatan Pimpinan Tinggi, Jabatan Fungsional, Kepemimpinan, dan Prajabatan",
+            "program_name": "PROGRAM PENGEMBANGAN SUMBER DAYA MANUSIA",
+            "organization_unit": "5.03.5.04.0.00.01.0000",
+            "budget_lra_idr": "2658787404.00",
+            "realization_idr": "2564565950.00",
+            "secondary_dimensions": [],
+            "rule_id": "G-4",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "unclassified": [
+          {
+            "subkegiatan_code": "1.03.08.2.01.0021",
+            "subkegiatan_name": "Pembangunan, Pemanfaatan, Pelestariaan dan Pembongkaran Bangunan Gedung untuk Kepentingan Strategis Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "191115423472.00",
+            "realization_idr": "181828897664.24",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.08.2.01.0017",
+            "subkegiatan_name": "Pengubahsuaian Bangunan Gedung untuk Kepentingan Strategis Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "30431099617.00",
+            "realization_idr": "29003202953.64",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.11.2.04.0005",
+            "subkegiatan_name": "Pengawasan dan Evaluasi Tertib Pemanfaatan Produk Jasa Konstruksi Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN JASA KONSTRUKSI",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "4421884200.00",
+            "realization_idr": "3796905316.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.12.2.01.0006",
+            "subkegiatan_name": "Pelaksanaan Persetujuan Substansi RDTR Kabupaten/Kota",
+            "program_name": "PROGRAM PENYELENGGARAAN PENATAAN RUANG",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "896647500.00",
+            "realization_idr": "705341032.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.11.2.01.0010",
+            "subkegiatan_name": "Fasilitasi Sertifikasi Tenaga Kerja Konstruksi Kualifikasi Jabatan Operator dan Teknisi atau Analis",
+            "program_name": "PROGRAM PENGEMBANGAN JASA KONSTRUKSI",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "678909500.00",
+            "realization_idr": "415573740.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.08.2.01.0022",
+            "subkegiatan_name": "Pembinaan dan Pengawasan Penyelenggaraan Bangunan Gedung",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "848523500.00",
+            "realization_idr": "369711500.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.08.2.01.0023",
+            "subkegiatan_name": "Penyelenggaraan Penerbitan Persetujuan Bangunan Gedung (PBG), Sertifikat Laik Fungsi (SLF), Surat Bukti Kepemilikan Bangunan Gedung (SBKBG), Rencana Teknis Pembongkaran Bangunan Gedung (RTB), Tim Profesi Ahli (TPA), Tim Penilai Teknis (TPT), Penilik, dan Pendataan Bangunan Gedung melalui SIMBG",
+            "program_name": "PROGRAM PENATAAN BANGUNAN GEDUNG",
+            "organization_unit": "1.03.1.04.2.10.03.0000",
+            "budget_lra_idr": "318748500.00",
+            "realization_idr": "256904525.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.03.12.2.03.0004",
+            "subkegiatan_name": "Pelaksanaan Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang",
+            "program_name": "PROGRAM PENYELENGGARAAN PENATAAN RUANG",
+            "organization_unit": "1.03.0.00.0.00.01.0000",
+            "budget_lra_idr": "312530050.00",
+            "realization_idr": "232051340.00",
+            "secondary_dimensions": [],
+            "rule_id": "D-1.03-lain",
+            "confidence": "low",
+            "review_status": "needs_review",
+            "warning_count": 0
+          }
+        ],
+        "other_public_services": [
+          {
+            "subkegiatan_code": "2.19.03.2.03.0003",
+            "subkegiatan_name": "Pembinaan dan Pengembangan Atlet Berprestasi Kabupaten/Kota",
+            "program_name": "PROGRAM PENGEMBANGAN KAPASITAS DAYA SAING KEOLAHRAGAAN",
+            "organization_unit": "2.19.0.00.0.00.01.0000",
+            "budget_lra_idr": "29797805727.00",
+            "realization_idr": "28511461159.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "O-2.19",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.19.03.2.05.0003",
+            "subkegiatan_name": "Penyediaan, Pengembangan dan Pemeliharaan Sarana dan Prasarana Olahraga Rekreasi",
+            "program_name": "PROGRAM PENGEMBANGAN KAPASITAS DAYA SAING KEOLAHRAGAAN",
+            "organization_unit": "2.19.0.00.0.00.01.0000",
+            "budget_lra_idr": "9638420081.00",
+            "realization_idr": "9042359030.00",
+            "secondary_dimensions": [
+              "human_development"
+            ],
+            "rule_id": "O-2.19",
+            "confidence": "medium",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.02.2.01.0006",
+            "subkegiatan_name": "Kerja Sama antar Lembaga dan Kemitraan dalam Teknik Pencegahan dan Penanganan Gangguan Ketentraman dan Ketertiban Umum",
+            "program_name": "PROGRAM PENINGKATAN KETENTERAMAN DAN KETERTIBAN UMUM",
+            "organization_unit": "1.05.0.00.0.00.02.0000",
+            "budget_lra_idr": "8668592000.00",
+            "realization_idr": "8617165800.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.04.2.01.0017",
+            "subkegiatan_name": "Pengadaan Sarana dan Prasarana Pencegahan, Penanggulangan Kebakaran dan Alat Pelindung Diri",
+            "program_name": "PROGRAM PENCEGAHAN, PENANGGULANGAN, PENYELAMATAN KEBAKARAN DAN PENYELAMATAN NON KEBAKARAN",
+            "organization_unit": "1.05.0.00.0.00.04.0000",
+            "budget_lra_idr": "7691074748.00",
+            "realization_idr": "7078776541.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.02.2.01.0016",
+            "subkegiatan_name": "Penindakan Atas Gangguan Ketenteraman dan Ketertiban Umum berdasarkan Perda dan Perkada Melalui Penertiban dan Penanganan Unjuk Rasa dan Kerusuhan Massa",
+            "program_name": "PROGRAM PENINGKATAN KETENTERAMAN DAN KETERTIBAN UMUM",
+            "organization_unit": "1.05.0.00.0.00.02.0000",
+            "budget_lra_idr": "5276452748.00",
+            "realization_idr": "5075486851.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.04.2.01.0002",
+            "subkegiatan_name": "Pemadaman dan Pengendalian Kebakaran dalam Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM PENCEGAHAN, PENANGGULANGAN, PENYELAMATAN KEBAKARAN DAN PENYELAMATAN NON KEBAKARAN",
+            "organization_unit": "1.05.0.00.0.00.04.0000",
+            "budget_lra_idr": "4259590800.00",
+            "realization_idr": "4180014900.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "1.05.02.2.01.0004",
+            "subkegiatan_name": "Pemberdayaan Perlindungan Masyarakat dalam rangka Ketentraman dan Ketertiban Umum",
+            "program_name": "PROGRAM PENINGKATAN KETENTERAMAN DAN KETERTIBAN UMUM",
+            "organization_unit": "1.05.0.00.0.00.02.0000",
+            "budget_lra_idr": "4321621100.00",
+            "realization_idr": "4003302550.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-1.05",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.12.04.2.03.0003",
+            "subkegiatan_name": "Fasilitasi Terkait Pengelolaan Informasi Administrasi Kependudukan",
+            "program_name": "PROGRAM PENGELOLAAN INFORMASI ADMINISTRASI KEPENDUDUKAN",
+            "organization_unit": "2.12.0.00.0.00.01.0000",
+            "budget_lra_idr": "3302316490.00",
+            "realization_idr": "3156273274.00",
+            "secondary_dimensions": [],
+            "rule_id": "O-2.12",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "contingency": [
+          {
+            "subkegiatan_code": "5.02.02.2.04.0009",
+            "subkegiatan_name": "Pengelolaan Dana Darurat dan Mendesak",
+            "program_name": "PROGRAM PENGELOLAAN KEUANGAN DAERAH",
+            "organization_unit": "5.02.0.00.0.00.01.0000",
+            "budget_lra_idr": "43520454015.00",
+            "realization_idr": "31691434200.00",
+            "secondary_dimensions": [],
+            "rule_id": "T03",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ],
+        "employment": [
+          {
+            "subkegiatan_code": "2.07.05.2.02.0005",
+            "subkegiatan_name": "Pengembangan Pelaksanaan Jaminan Sosial Tenaga Kerja dan Fasilitas Kesejahteraan Pekerja",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "16162131237.00",
+            "realization_idr": "13225349625.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.03.2.01.0001",
+            "subkegiatan_name": "Proses Pelaksanaan Pendidikan dan Pelatihan Keterampilan bagi Pencari Kerja berdasarkan Klaster Kompetensi",
+            "program_name": "PROGRAM PELATIHAN KERJA DAN PRODUKTIVITAS TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "3906292818.00",
+            "realization_idr": "3691060557.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.04.0002",
+            "subkegiatan_name": "Penyediaan Layanan Terpadu pada Calon Pekerja Migran",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "404061400.00",
+            "realization_idr": "377997740.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.01.0005",
+            "subkegiatan_name": "Perluasan Kesempatan Kerja",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "362166758.00",
+            "realization_idr": "313080210.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.04.2.03.0003",
+            "subkegiatan_name": "Job Fair/Bursa Kerja",
+            "program_name": "PROGRAM PENEMPATAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "165225277.00",
+            "realization_idr": "160872998.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.03.2.02.0001",
+            "subkegiatan_name": "Pembinaan Lembaga Pelatihan Kerja Swasta",
+            "program_name": "PROGRAM PELATIHAN KERJA DAN PRODUKTIVITAS TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "117519100.00",
+            "realization_idr": "109860080.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.02.2.01.0001",
+            "subkegiatan_name": "Penyusunan Rencana Tenaga Kerja Makro",
+            "program_name": "PROGRAM PERENCANAAN TENAGA KERJA",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "143219800.00",
+            "realization_idr": "102511400.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          },
+          {
+            "subkegiatan_code": "2.07.05.2.02.0001",
+            "subkegiatan_name": "Pencegahan Perselisihan Hubungan Industrial, Mogok Kerja, dan Penutupan Perusahaan yang Berakibat/Berdampak pada Kepentingan di 1 (Satu) Daerah Kabupaten/Kota",
+            "program_name": "PROGRAM HUBUNGAN INDUSTRIAL",
+            "organization_unit": "3.31.2.07.3.32.01.0000",
+            "budget_lra_idr": "104037500.00",
+            "realization_idr": "96457825.00",
+            "secondary_dimensions": [
+              "poverty"
+            ],
+            "rule_id": "D-2.07",
+            "confidence": "high",
+            "review_status": "draft_unreviewed",
+            "warning_count": 0
+          }
+        ]
+      },
+      "warnings": [
+        "Klasifikasi adalah aturan draf yang disusun agen AI dari nomenklatur Permendagri 90/2019 dan belum ditinjau manusia.",
+        "Klasifikasi menyatakan relevansi program terhadap dimensi, bukan dampak belanja terhadap indikator.",
+        "Transfer ke desa (15,81%) tidak diatribusikan ke dimensi; penggunaan akhirnya tercatat di APBDes (lapis terpisah).",
+        "Cakupan 99,99% realisasi LRA kabupaten; satu kegiatan terakhir berada di halaman pindaian.",
+        "Kode sub kegiatan 2024 memakai penomoran baru (4 digit); perbandingan dengan 2023 hanya per kategori."
+      ]
+    }
+  }
+}

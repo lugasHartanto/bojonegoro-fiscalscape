@@ -1,0 +1,437 @@
+{
+  "generated_at": "2026-12-01T14:54:33+00:00",
+  "baseline_year": 2024,
+  "basis": "Realisasi APBD 2024 (Perda 10/2025 Pertanggungjawaban APBD 2024), tahun teraudit terbaru",
+  "disclaimer": "Simulasi eksploratif, bukan proyeksi resmi Pemerintah Kabupaten Bojonegoro dan bukan estimasi dampak kausal pembangunan.",
+  "revenue": {
+    "pad": "944361347667.05",
+    "dbh_sda": "1998459557517.00",
+    "dbh_pajak": "729940729000.00",
+    "dau": "970298067448.00",
+    "dak": "353769484051.00",
+    "dana_desa": "409159619000.00",
+    "insentif_fiskal": "21034072000.00",
+    "transfer_antardaerah": "219174683000.00",
+    "lain_lain_sah": "78043003717.00"
+  },
+  "revenue_total": "5724240563400.05",
+  "revenue_source": "Perda Kabupaten Bojonegoro 10/2025, Lampiran I.2 hlm. 37 (BPKAD); total cocok dengan DJPK SIKD (PASS, selisih Rp0,05)",
+  "expenditure": {
+    "pegawai": "1412990568715.60",
+    "barang_jasa": "1425944765233.20",
+    "modal": "1942965702305.80",
+    "lainnya": "1795556074153.90"
+  },
+  "expenditure_total": "6577457110408.50",
+  "expenditure_source": "DJPK SIKD, kelompok belanja realisasi 2024; total direkonsiliasi dengan LRA/Perda (PASS)",
+  "financing": {
+    "penerimaan": "2887322955170.20",
+    "pengeluaran": "10000000000.00"
+  },
+  "financing_net": "2877322955170.20",
+  "silpa_end": "2024106408161.75",
+  "silpa_cross_check": {
+    "later_documents_idr": "2024106408162.00",
+    "difference_idr": "-0.25",
+    "note": "Penerimaan pembiayaan 2025 (SiLPA 2024) pada LRA dan Penjabaran APBD 2025."
+  },
+  "productive": {
+    "classified_total_idr": "6577053968158.55",
+    "coverage_vs_regency_lra": "99.99%",
+    "tiers": {
+      "V": {
+        "label": "Transfer ke desa",
+        "realization_idr": "1039756450943.67"
+      },
+      "U": {
+        "label": "Belum terklasifikasi",
+        "realization_idr": "217150732194.88"
+      },
+      "D1": {
+        "label": "Sektor produktif inti (program substantif)",
+        "realization_idr": "133763527478.39"
+      },
+      "A": {
+        "label": "Program penunjang OPD sektor produktif",
+        "realization_idr": "53642510915.00"
+      },
+      "D2": {
+        "label": "Sektor berdekatan: tenaga kerja, pangan, lingkungan hidup, ESDM",
+        "realization_idr": "42450331363.00"
+      },
+      "I": {
+        "label": "Infrastruktur pendukung produksi (irigasi, embung)",
+        "realization_idr": "49089985157.35"
+      },
+      "M": {
+        "label": "Infrastruktur serbaguna (bendungan, banjir, drainase, jalan, permukiman, perhubungan)",
+        "realization_idr": "1587774009437.58"
+      },
+      "O": {
+        "label": "Lainnya (pendidikan, kesehatan, tata kelola, sosial, penunjang lain)",
+        "realization_idr": "3453426420668.68"
+      }
+    },
+    "definitions": {
+      "narrow": [
+        "D1"
+      ],
+      "baseline": [
+        "D1",
+        "A"
+      ],
+      "broad": [
+        "D1",
+        "A",
+        "D2",
+        "I"
+      ]
+    },
+    "source": "Lampiran I.4 Perda 10/2025; tier eksklusif, klasifikasi draf belum ditinjau manusia"
+  },
+  "pilot_programs": {
+    "irigasi": {
+      "realization_idr": "49133508262.35",
+      "subkegiatan": [
+        {
+          "code": "1.03.02.2.02.0002",
+          "name": "Pembangunan Jaringan Irigasi Permukaan",
+          "organization_unit": "1.03.0.00.0.00.02.0000",
+          "realization_idr": "37406596722.35"
+        },
+        {
+          "code": "1.03.02.2.02.0014",
+          "name": "Rehabilitasi Jaringan Irigasi Permukaan",
+          "organization_unit": "1.03.0.00.0.00.02.0000",
+          "realization_idr": "7280878130.00"
+        },
+        {
+          "code": "3.27.03.2.02.0010",
+          "name": "Rehabilitasi dan Pemeliharaan Jaringan Irigasi Usaha Tani",
+          "organization_unit": "2.09.3.27.0.00.01.0000",
+          "realization_idr": "4446033410.00"
+        }
+      ]
+    },
+    "jalan_usaha_tani": {
+      "realization_idr": "35589224050.00",
+      "subkegiatan": [
+        {
+          "code": "3.27.03.2.02.0003",
+          "name": "Pembangunan, Rehabilitasi dan Pemeliharaan Jalan Usaha Tani",
+          "organization_unit": "2.09.3.27.0.00.01.0000",
+          "realization_idr": "35589224050.00"
+        }
+      ]
+    },
+    "penyuluhan_pertanian": {
+      "realization_idr": "2122541322.00",
+      "subkegiatan": [
+        {
+          "code": "3.27.07.2.01.0001",
+          "name": "Peningkatan Kapasitas Kelembagaan Penyuluhan Pertanian di Kecamatan dan Desa",
+          "organization_unit": "2.09.3.27.0.00.01.0000",
+          "realization_idr": "556028100.00"
+        },
+        {
+          "code": "3.27.07.2.01.0003",
+          "name": "Penyediaan dan Pemanfaatan Sarana dan Prasarana Penyuluhan Pertanian",
+          "organization_unit": "2.09.3.27.0.00.01.0000",
+          "realization_idr": "1566513222.00"
+        }
+      ]
+    }
+  },
+  "anchors": {
+    "dbh_total_yoy_pct": {
+      "2022": 1.99,
+      "2023": 1.1,
+      "2024": -12.68,
+      "2025": 21.39
+    },
+    "pad_total_yoy_pct": {
+      "2022": -15.87,
+      "2023": 8.9,
+      "2024": 7.86,
+      "2025": 21.48
+    },
+    "min_yoy_dbh_total_audited": -12.68,
+    "min_yoy_dbh_total_audited_year": 2024,
+    "budget_2026_vs_realization_2024_dbh_total": -51.99,
+    "yoy_2025_dbh_total": 21.39,
+    "yoy_2025_pad_total": 21.48,
+    "note": "Realisasi 2025 berasal dari kolom pembanding LRA berjalan 2026 (belum diaudit). Anggaran 2026 = APBD murni."
+  },
+  "parameters": {
+    "dbh_pct": {
+      "label": "Perubahan DBH",
+      "unit": "%",
+      "min": -80,
+      "max": 80,
+      "step": 0.5,
+      "default_status": "ilustratif"
+    },
+    "pad_pct": {
+      "label": "Perubahan PAD",
+      "unit": "%",
+      "min": -50,
+      "max": 50,
+      "step": 0.5,
+      "default_status": "ilustratif"
+    },
+    "transfer_other_pct": {
+      "label": "Perubahan transfer selain DBH (DAU, DAK, Dana Desa, insentif, antardaerah)",
+      "unit": "%",
+      "min": -30,
+      "max": 30,
+      "step": 0.5,
+      "default_status": "ilustratif"
+    },
+    "spending_pct": {
+      "label": "Perubahan total belanja (proporsional ke semua pos)",
+      "unit": "%",
+      "min": -30,
+      "max": 30,
+      "step": 0.5,
+      "default_status": "ilustratif"
+    },
+    "financing_pct": {
+      "label": "Perubahan pembiayaan netto",
+      "unit": "%",
+      "min": -100,
+      "max": 50,
+      "step": 1,
+      "default_status": "ilustratif"
+    },
+    "realloc_idr": {
+      "label": "Realokasi budget-neutral ke sektor produktif",
+      "unit": "Rp",
+      "min": 0,
+      "step": 1000000000,
+      "default_status": "ilustratif"
+    },
+    "realloc_cap_pct": {
+      "label": "Batas realokasi dari pos sumber",
+      "unit": "%",
+      "min": 0,
+      "max": 20,
+      "step": 0.5,
+      "default": 5,
+      "default_status": "ilustratif",
+      "note": "Pos sumber memuat gaji, kontrak, dan kewajiban yang tidak dapat dipindah; batas ini asumsi, bukan ketentuan."
+    },
+    "additional_productive_idr": {
+      "label": "Tambahan belanja sektor produktif (menambah total belanja)",
+      "unit": "Rp",
+      "min": 0,
+      "step": 1000000000,
+      "default_status": "ilustratif"
+    }
+  },
+  "presets": [
+    {
+      "id": "A",
+      "name": "Referensi baseline",
+      "rationale": "Struktur realisasi 2024 tanpa perubahan asumsi.",
+      "values": {},
+      "status": "empiris",
+      "derived_from": {}
+    },
+    {
+      "id": "B1",
+      "name": "Tekanan pendapatan: penurunan DBH historis",
+      "rationale": "Perubahan DBH total = penurunan tahunan terbesar yang teramati pada realisasi 2021–2024.",
+      "status": "empiris",
+      "values": {
+        "dbh_pct": -12.68
+      },
+      "derived_from": {
+        "dbh_pct": "min_yoy_dbh_total_audited"
+      }
+    },
+    {
+      "id": "B2",
+      "name": "Tekanan pendapatan: DBH setara anggaran 2026",
+      "rationale": "Perubahan DBH total = anggaran DBH APBD 2026 dibanding realisasi DBH 2024. Anggaran DBH historis jauh di bawah realisasi; ini batas bawah konservatif, bukan prakiraan.",
+      "status": "empiris",
+      "values": {
+        "dbh_pct": -51.99
+      },
+      "derived_from": {
+        "dbh_pct": "budget_2026_vs_realization_2024_dbh_total"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Perbaikan pendapatan",
+      "rationale": "Perubahan DBH total dan PAD = perubahan 2024→2025 (realisasi 2025 dari kolom pembanding LRA berjalan 2026, belum diaudit). Kenaikan DBH tidak berarti seluruhnya dapat dipakai bebas.",
+      "status": "empiris (belum diaudit)",
+      "values": {
+        "dbh_pct": 21.39,
+        "pad_pct": 21.48
+      },
+      "derived_from": {
+        "dbh_pct": "yoy_2025_dbh_total",
+        "pad_pct": "yoy_2025_pad_total"
+      }
+    },
+    {
+      "id": "D",
+      "name": "Skenario kustom",
+      "rationale": "Pengguna mengatur sendiri semua asumsi; semua nilai berstatus ilustratif.",
+      "values": {},
+      "status": "ilustratif",
+      "derived_from": {}
+    }
+  ],
+  "source_pools": {
+    "M": "Infrastruktur serbaguna (bendungan, banjir, drainase, jalan, permukiman, perhubungan)",
+    "O": "Lainnya (pendidikan, kesehatan, tata kelola, sosial, penunjang lain)"
+  },
+  "excluded_from_reallocation": {
+    "V": "Transfer ke desa: kewajiban transfer, tidak dimodelkan sebagai sumber realokasi",
+    "U": "Belum terklasifikasi: tujuan belum diketahui"
+  },
+  "legal_rules": [
+    {
+      "id": "UU1-2022-P146",
+      "text": "Belanja pegawai di luar tunjangan guru yang dialokasikan melalui TKD paling tinggi 30% dari total belanja APBD; penyesuaian paling lama 5 tahun sejak UU diundangkan (5 Januari 2022).",
+      "source": "UU Nomor 1 Tahun 2022, Pasal 146 ayat (1)–(2), hlm. 90",
+      "modeled": "indikatif",
+      "note": "Belanja pegawai realisasi dibagi total belanja adalah batas atas, karena tunjangan guru melalui TKD belum dapat dikurangkan; ketentuan berlaku untuk alokasi APBD, bukan realisasi."
+    },
+    {
+      "id": "UU1-2022-P147",
+      "text": "Belanja infrastruktur pelayanan publik paling rendah 40% dari total belanja APBD di luar belanja bagi hasil dan/atau transfer kepada daerah dan/atau desa; penyesuaian paling lama 5 tahun.",
+      "source": "UU Nomor 1 Tahun 2022, Pasal 147 ayat (1)–(3), hlm. 90–91",
+      "modeled": "tidak",
+      "note": "Tidak dapat dihitung: klasifikasi belanja infrastruktur pelayanan publik menurut ketentuan pelaksana belum tersedia di data FiscalScape; tier M bukan padanannya."
+    },
+    {
+      "id": "UU1-2022-P148",
+      "text": "Daerah yang tidak melaksanakan ketentuan alokasi belanja Pasal 145–147 dapat dikenai sanksi penundaan dan/atau pemotongan TKD yang tidak ditentukan penggunaannya.",
+      "source": "UU Nomor 1 Tahun 2022, Pasal 148, hlm. 91",
+      "modeled": "tidak",
+      "note": "Konsekuensi; tidak dimodelkan."
+    },
+    {
+      "id": "UU1-2022-P149",
+      "text": "SiLPA yang telah ditentukan penggunaannya wajib dianggarkan sesuai penggunaannya.",
+      "source": "UU Nomor 1 Tahun 2022, Pasal 149 ayat (1), hlm. 91",
+      "modeled": "tidak",
+      "note": "Komposisi SiLPA terikat dan bebas tidak tersedia; ruang anggaran simulasi bersifat ilustratif dan belum dikurangi SiLPA terikat."
+    }
+  ],
+  "unverified_obligations": [
+    "Belanja fungsi pendidikan minimal 20% (konstitusi/UU Sisdiknas): belum diverifikasi dari teks resmi di proyek ini dan tidak dimodelkan.",
+    "Alokasi Dana Desa minimal 10% dari dana perimbangan dikurangi DAK (UU Desa): belum diverifikasi dan tidak dimodelkan.",
+    "Bagian DBH yang ditentukan penggunaannya (mis. DBH cukai hasil tembakau, dana reboisasi): rincian per jenis tidak tersedia; tidak dimodelkan.",
+    "Putusan MK Nomor 19/PUU-XXII/2024 terkait UU 1/2022 tercatat di basis data BPK; isinya belum diperiksa terhadap Pasal 146–149."
+  ],
+  "statuses": {
+    "empiris": "Nilai dihitung dari data realisasi atau anggaran resmi yang terdaftar; bukan prakiraan.",
+    "ilustratif": "Asumsi pengguna atau rentang eksploratif tanpa dasar empiris; bukan prakiraan.",
+    "normatif": "Batas atau target dari peraturan atau usulan kebijakan."
+  },
+  "literature": [
+    {
+      "id": "SC01",
+      "doi": "10.1093/ej/ueaf022",
+      "authors": "Cassidy, T.",
+      "year": 2025,
+      "title": "Revenue Persistence and Public Service Delivery",
+      "journal": "The Economic Journal",
+      "access": "abstract",
+      "finding": "Respons belanja daerah di Indonesia kuat terhadap kenaikan DAU yang permanen, tetapi tidak terhadap guncangan sementara bagi hasil migas.",
+      "method_implication": "Penerimaan DBH dimodelkan sebagai pos yang dapat naik-turun dan diuji terpisah dari transfer lain; tidak ada asumsi bahwa kenaikan DBH sementara otomatis menjadi layanan."
+    },
+    {
+      "id": "SC02",
+      "doi": "10.1016/j.jdeveco.2026.103811",
+      "authors": "Brehm, M. E., Brehm, P. A., Cassidy, A., & Cassidy, T.",
+      "year": 2026,
+      "title": "Resource booms, revenue sharing, and growth",
+      "journal": "Journal of Development Economics",
+      "access": "full_text",
+      "finding": "Bagi hasil migas rata-rata tidak merugikan manufaktur lokal dan menaikkan PDRB nonmigas (eksperimen alamiah, Indonesia).",
+      "method_implication": "Simulator tidak menerjemahkan perubahan DBH menjadi pertumbuhan; temuan ini hanya konteks."
+    },
+    {
+      "id": "SC03",
+      "doi": "10.1080/00074918.2023.2180838",
+      "authors": "Lewis, B. D.",
+      "year": 2023,
+      "title": "Indonesia’s New Fiscal Decentralisation Law: A Critical Assessment",
+      "journal": "Bulletin of Indonesian Economic Studies",
+      "access": "abstract",
+      "finding": "UU 1/2022 memperkuat kendali pusat lewat insentif kinerja, earmark pendapatan, dan mandat belanja.",
+      "method_implication": "Mandat belanja Pasal 146–149 ditampilkan; yang tidak dapat dihitung dinyatakan, bukan diabaikan."
+    },
+    {
+      "id": "SC04",
+      "doi": "10.3390/economies10050108",
+      "authors": "Desdiani, N. A., Sabrina, S., Husna, M., Budiman, A. C., Afifi, F. A. R., & Halimatussadiah, A.",
+      "year": 2022,
+      "title": "Local Budget Resilience in Times of COVID-19 Crisis: Evidence from Indonesia",
+      "journal": "Economies",
+      "access": "abstract",
+      "finding": "Saat COVID-19, provinsi yang bergantung transfer sulit menjalankan kebijakan kontrasiklus; ruang fiskal menyempit.",
+      "method_implication": "Skenario tekanan pendapatan menunjukkan kebutuhan penyesuaian, bukan respons kebijakan otomatis."
+    },
+    {
+      "id": "SC05",
+      "doi": "10.1371/journal.pone.0301710",
+      "authors": "Hidayat, B. A., Supartoyo, Y. H., Setiawan, S., Ragimun, R., & Salim, Z.",
+      "year": 2024,
+      "title": "Government infrastructure investment stimulation through booming natural resources: Evidence from a lower-middle-income country",
+      "journal": "PLOS ONE",
+      "access": "abstract",
+      "finding": "Peran DBH SDA terhadap belanja infrastruktur daerah di 508 kabupaten/kota masih rendah (panel dinamis GMM).",
+      "method_implication": "Tambahan DBH tidak diasumsikan otomatis menjadi belanja produktif; realokasi diatur pengguna."
+    },
+    {
+      "id": "SC06",
+      "doi": "10.1016/j.jge.2024.100119",
+      "authors": "Lartey, A.",
+      "year": 2024,
+      "title": "Government responses to oilfield discoveries: Impact of resource wealth on non-resource tax revenues",
+      "journal": "Journal of Government and Economics",
+      "access": "abstract",
+      "finding": "Penemuan ladang minyak besar diikuti kenaikan penerimaan pajak nonsumber daya (lintas negara).",
+      "method_implication": "Perubahan PAD dan DBH diatur sebagai parameter terpisah; tidak ada koefisien silang."
+    },
+    {
+      "id": "SC07",
+      "doi": "10.3390/su172411284",
+      "authors": "Kluza, K., & Wójtowicz, K.",
+      "year": 2025,
+      "title": "Intergovernmental Transfers as Determinants of Municipal Fiscal Sustainability: A Review of Theory and Empirical Evidence from Polish Municipalities",
+      "journal": "Sustainability",
+      "access": "abstract",
+      "finding": "Jenis transfer berbeda (umum vs khusus) berpengaruh berbeda terhadap keberlanjutan fiskal kota (Polandia).",
+      "method_implication": "Transfer selain DBH dipisahkan dari DBH sebagai parameter sendiri."
+    },
+    {
+      "id": "SC08",
+      "doi": "10.1111/pbaf.70007",
+      "authors": "Rissanen, M., Savolainen, J., & Collan, M.",
+      "year": 2025,
+      "title": "Stochastic Simulation Model for Forecasting Index‐Linked Public Expenditure",
+      "journal": "Public Budgeting & Finance",
+      "access": "abstract",
+      "finding": "Model simulasi stokastik memberi proyeksi probabilistik belanja terindeks, dengan distribusi input yang dimodelkan.",
+      "method_implication": "Simulator ini deterministik; probabilitas tidak ditampilkan karena distribusi empiris pendapatan Bojonegoro belum tersedia."
+    },
+    {
+      "id": "SC09",
+      "doi": "10.33105/itrev.v10i3.1356",
+      "authors": "Somantri, A. A., Muslimin, Kadang, J., Darman, Munawarah, & Rahim, A.",
+      "year": 2025,
+      "title": "Government Financial Management Review: The Impact of Government Spending and Budget Surplus (SiLPA) on Regional Development",
+      "journal": "Indonesian Treasury Review: Jurnal Perbendaharaan, Keuangan Negara dan Kebijakan Publik",
+      "access": "abstract",
+      "finding": "SiLPA dan jenis belanja dianalisis terhadap kinerja ekonomi provinsi (PCA dan panel 2020–2024).",
+      "method_implication": "SiLPA ditampilkan sebagai hasil identitas akuntansi, bukan sebagai pendorong pertumbuhan."
+    }
+  ]
+}

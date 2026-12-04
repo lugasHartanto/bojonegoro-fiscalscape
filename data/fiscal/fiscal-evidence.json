@@ -1,0 +1,1994 @@
+{
+  "generated_at": "2026-12-01T14:51:27+00:00",
+  "unit": "IDR",
+  "methodology": [
+    "Angka utama berasal dari DJPK SIKD (postur APBD Kabupaten Bojonegoro) dan dicocokkan dengan dokumen BPKAD: Perda APBD, Ringkasan APBD, LRA, dan Perda Pertanggungjawaban.",
+    "Anggaran dan realisasi tidak pernah digabung. Versi anggaran ditampilkan sebagaimana dinyatakan DJPK, berdampingan dengan versi hasil inferensi dari dokumen daerah.",
+    "Status rekonsiliasi: Terverifikasi (cocok ≤ Rp1), Selisih dijelaskan (ada jembatan angka yang menutup selisih), Selisih belum terjelaskan, Belum dapat diverifikasi (tidak ada dokumen pembanding yang setara).",
+    "Seri terekonsiliasi hanya memuat nilai berstatus Terverifikasi atau Selisih dijelaskan; tahun lain dibiarkan kosong, tidak diinterpolasi.",
+    "Sebagian nilai pembanding dibaca dari PDF pindaian (OCR atau transkripsi manual) dan belum diverifikasi manusia; metode tercantum pada setiap pembanding.",
+    "Data 2026 bersifat sementara (year-to-date) dan tidak dibandingkan dengan angka tahunan."
+  ],
+  "years": [
+    {
+      "year": 2021,
+      "is_provisional": false,
+      "reporting_period": "2021",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2021&provinsi=13&pemda=04",
+      "flags": [
+        "portal_anomaly_flag"
+      ],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": "original",
+        "status": "confirmed"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "3788741923938.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "original",
+            "explanation": "Cocok dengan 2 dokumen pembanding (toleransi Rp1.00). DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "4294828164260.84",
+                "difference": "-506086240322.84"
+              },
+              {
+                "dataset_id": "bpkad-2021-ringkasan_perda_apbd-induk-3689",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "3788741923938.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2021-ringkasan_perda_apbd-perubahan-3690",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "3788741923938.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2021-ringkasan_perda_apbd-perubahan-3690",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "4288578614260.84",
+                "difference": "-499836690322.84"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5904101073579.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 2 dokumen pembanding (toleransi Rp1.00). DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5904101073579.53",
+                "difference": "-0.53"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "5904101073579.53",
+                "difference": "-0.53"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "6219905393959.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "original",
+            "explanation": "Cocok dengan 1 dokumen pembanding (toleransi Rp1.00). DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "6283560670041.47",
+                "difference": "-63655276082.47"
+              },
+              {
+                "dataset_id": "bpkad-2021-ringkasan_perda_apbd-perubahan-3690",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "6219905393959.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2021-ringkasan_perda_apbd-perubahan-3690",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "6277311120041.47",
+                "difference": "-57405726082.47"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5086919540150.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00). DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5086919540149.46",
+                "difference": "0.54"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "5086919540149.46",
+                "difference": "0.54"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5086919540149.46",
+                "difference": "0.54"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "2431163470021.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini. DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "1988732505780.63",
+                "difference": "442430964240.37"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "2010515528369.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00). DJPK menandai data tahun ini 'terindikasi anomali'.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2021-lra-perubahan-3676",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2010515528368.95",
+                "difference": "0.05"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "2010515528368.95",
+                "difference": "0.05"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2010515528368.95",
+                "difference": "0.05"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "691312969472.00",
+          "realization": "955640728380.00"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "2894847011324.00",
+          "realization": "4578724111629.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "202581943142.00",
+          "realization": "369736233570.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1456960346624.00",
+          "realization": "1003863956327.00"
+        },
+        {
+          "description": "Belanja Barang Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1116568347861.00",
+          "realization": "1015098124613.00"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1973496089827.00",
+          "realization": "1619932427857.00"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1672880609647.00",
+          "realization": "1448025031353.00"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "2431163470021.00",
+          "realization": "2010515528369.00"
+        },
+        {
+          "description": "Pengeluaran Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "0.00",
+          "realization": "0.00"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "is_provisional": false,
+      "reporting_period": "2022",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2022&provinsi=13&pemda=04",
+      "flags": [],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": "original",
+        "status": "confirmed"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "4148106838565.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "original",
+            "explanation": "Cocok dengan 2 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "lra_budget",
+                "method": "pdf_text_extraction",
+                "amount": "4200963805566.00",
+                "difference": "-52856967001.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "lra_budget",
+                "method": "pdf_text_extraction",
+                "amount": "4200963805566.00",
+                "difference": "-52856967001.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-ringkasan_perda_apbd-induk-4158",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "4148106838565.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-ringkasan_perda_apbd-perubahan-4159",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "4148106838565.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-ringkasan_perda_apbd-perubahan-4159",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "4199355630566.00",
+                "difference": "-51248792001.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5767294392548.70",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "5767294392548.71",
+                "difference": "-0.01"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "5767294392548.71",
+                "difference": "-0.01"
+              },
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5767294392548.71",
+                "difference": "-0.01"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "5947603263629.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "6493152149138.00",
+                "difference": "-545548885509.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "6493152149138.00",
+                "difference": "-545548885509.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "lra_budget",
+                "method": "pdf_text_extraction",
+                "amount": "6493152149138.00",
+                "difference": "-545548885509.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5378042311460.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 4 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "5378042311459.99",
+                "difference": "0.01"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5378042311459.99",
+                "difference": "0.01"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "5378042311459.99",
+                "difference": "0.01"
+              },
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5378042311459.99",
+                "difference": "0.01"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "1799496425064.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "2292188343572.00",
+                "difference": "-492691918508.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "2292188343572.00",
+                "difference": "-492691918508.00"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "lra_budget",
+                "method": "pdf_text_extraction",
+                "amount": "2292188343572.00",
+                "difference": "-492691918508.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "2828546727244.80",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 4 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "2828546727244.83",
+                "difference": "-0.03"
+              },
+              {
+                "dataset_id": "bpkad-2022-lra-perubahan-4144",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2828546727244.83",
+                "difference": "-0.03"
+              },
+              {
+                "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "2828546727244.83",
+                "difference": "-0.03"
+              },
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2828546727244.83",
+                "difference": "-0.03"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "784988095818.00",
+          "realization": "804014681241.71"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "3189178892500.00",
+          "realization": "4700349821884.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "173939850247.00",
+          "realization": "262929889423.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1237641048978.00",
+          "realization": "1036828196739.00"
+        },
+        {
+          "description": "Belanja Barang Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1220153997375.00",
+          "realization": "1148717926783.50"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1450237513745.00",
+          "realization": "1261894634368.70"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2039570703531.00",
+          "realization": "1930601553568.80"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "1822250784177.00",
+          "realization": "2828546727244.80"
+        },
+        {
+          "description": "Pengeluaran Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "22754359113.00",
+          "realization": "0.00"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "is_provisional": false,
+      "reporting_period": "2023",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2023&provinsi=13&pemda=04",
+      "flags": [],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": "original",
+        "status": "confirmed"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "5219452699369.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "original",
+            "explanation": "Cocok dengan 2 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "5455797012840.00",
+                "difference": "-236344313471.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-perda_pertanggungjawaban_apbd-perubahan-4760",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "5455797012840.00",
+                "difference": "-236344313471.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-ringkasan_perda_apbd-induk-4757",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "5219452699369.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-ringkasan_rka_perubahan_apbd-perubahan-4907",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "5219452699369.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-ringkasan_rka_perubahan_apbd-perubahan-4907",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "5324552779942.00",
+                "difference": "-105100080573.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5281160522655.90",
+            "derived_amount": null,
+            "status": "FAIL",
+            "status_prompt02": "FAIL",
+            "required_basis": "realization",
+            "explanation": "Selisih Rp-735662186646.90 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization').",
+            "case_id": "A-2023-realization",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6016822709302.80",
+                "difference": "-735662186646.90"
+              },
+              {
+                "dataset_id": "bpkad-2023-perda_pertanggungjawaban_apbd-perubahan-4760",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6016822709302.80",
+                "difference": "-735662186646.90"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6016822709302.80",
+                "difference": "-735662186646.90"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6016822709302.80",
+                "difference": "-735662186646.90"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "6974265726251.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "original",
+            "explanation": "Cocok dengan 1 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "8073595821174.00",
+                "difference": "-1099330094923.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-perda_pertanggungjawaban_apbd-perubahan-4760",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "8073595821174.00",
+                "difference": "-1099330094923.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-ringkasan_rka_perubahan_apbd-perubahan-4907",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "6974265726251.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2023-ringkasan_rka_perubahan_apbd-perubahan-4907",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "7942351588276.00",
+                "difference": "-968085862025.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "6124812066017.30",
+            "derived_amount": null,
+            "status": "FAIL",
+            "status_prompt02": "FAIL",
+            "required_basis": "realization",
+            "explanation": "Selisih Rp-223276820758.25 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization').",
+            "case_id": "A-2023-realization",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6348088886775.55",
+                "difference": "-223276820758.25"
+              },
+              {
+                "dataset_id": "bpkad-2023-perda_pertanggungjawaban_apbd-perubahan-4760",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6348088886775.55",
+                "difference": "-223276820758.25"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6348088886775.55",
+                "difference": "-223276820758.25"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6348088886775.55",
+                "difference": "-223276820758.25"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "1754813026882.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "2617798808334.00",
+                "difference": "-862985781452.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "3218291748020.10",
+            "derived_amount": null,
+            "status": "FAIL",
+            "status_prompt02": "FAIL",
+            "required_basis": "realization",
+            "explanation": "Selisih Rp-21991938.30 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization').",
+            "case_id": "A-2023-realization",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2023-lra-perubahan-4747",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "3218313739958.40",
+                "difference": "-21991938.30"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "3218313739958.40",
+                "difference": "-21991938.30"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "3218313739958.40",
+                "difference": "-21991938.30"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "900087500609.00",
+          "realization": "799663693863.90"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "4145425348513.00",
+          "realization": "4213546621711.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "173939850247.00",
+          "realization": "267950207081.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1573468905638.00",
+          "realization": "995840651535.00"
+        },
+        {
+          "description": "Belanja Barang dan Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1330276332253.00",
+          "realization": "1178238024327.20"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2568789041727.00",
+          "realization": "2025416667939.80"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1501731446633.00",
+          "realization": "1925316722215.30"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "2254813026882.00",
+          "realization": "3218291748020.10"
+        },
+        {
+          "description": "Pengeluaran Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "500000000000.00",
+          "realization": "0.00"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "is_provisional": false,
+      "reporting_period": "2024",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2024&provinsi=13&pemda=04",
+      "flags": [],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": "lra_budget",
+        "status": "contradicts_source_label"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "5509682030546.00",
+            "derived_amount": null,
+            "status": "EXPLAINED_DIFFERENCE",
+            "status_prompt02": "FAIL",
+            "required_basis": "original",
+            "explanation": "Selisih Rp74063063499.00 terhadap bpkad-2024-ringkasan_perda_apbd-induk-5169 (basis 'original'). Angka DJPK justru cocok dengan basis: lra_budget. Dijelaskan oleh kasus B-2024-budget-version: jembatan menutup selisih (lihat investigation.bridge).",
+            "case_id": "B-2024-budget-version",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "5509682030546.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "5509682030546.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_perda_apbd-induk-5169",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "5435618967047.00",
+                "difference": "74063063499.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "5435618967047.00",
+                "difference": "74063063499.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "5492421422546.00",
+                "difference": "17260608000.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "5724240563400.00",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 4 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "5724240563400.05",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5724240563400.05",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "5724240563400.05",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "5724240563400.05",
+                "difference": "-0.05"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "8206220874805.00",
+            "derived_amount": null,
+            "status": "EXPLAINED_DIFFERENCE",
+            "status_prompt02": "FAIL",
+            "required_basis": "original",
+            "explanation": "Selisih Rp-28808325813.00 terhadap bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247 (basis 'original'). Angka DJPK justru cocok dengan basis: lra_budget. Dijelaskan oleh kasus B-2024-budget-version: jembatan menutup selisih (lihat investigation.bridge).",
+            "case_id": "B-2024-budget-version",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "8206220874805.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "8206220874805.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "8235029200618.00",
+                "difference": "-28808325813.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "8188960266805.00",
+                "difference": "17260608000.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "6577457110408.50",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 4 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6577457110408.55",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6577457110408.55",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6577457110408.55",
+                "difference": "-0.05"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6577457110408.55",
+                "difference": "-0.05"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "2696538844259.00",
+            "derived_amount": null,
+            "status": "EXPLAINED_DIFFERENCE",
+            "status_prompt02": "FAIL",
+            "required_basis": "original",
+            "explanation": "Selisih Rp-102871389312.00 terhadap bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247 (basis 'original'). Angka DJPK justru cocok dengan basis: lra_budget, revised. Dijelaskan oleh kasus B-2024-budget-version: jembatan menutup selisih (lihat investigation.bridge).",
+            "case_id": "B-2024-budget-version",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "2696538844259.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "2696538844259.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "original",
+                "method": "pdf_text_extraction",
+                "amount": "2799410233571.00",
+                "difference": "-102871389312.00"
+              },
+              {
+                "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+                "basis": "revised",
+                "method": "pdf_text_extraction",
+                "amount": "2696538844259.00",
+                "difference": "0.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "2877322955170.20",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "2877322955170.16",
+                "difference": "0.04"
+              },
+              {
+                "dataset_id": "bpkad-2024-lra-na-5160",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2877322955170.16",
+                "difference": "0.04"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2877322955170.16",
+                "difference": "0.04"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "904001559764.00",
+          "realization": "944361347667.05"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "4325009733000.00",
+          "realization": "4482661529016.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "280670737782.00",
+          "realization": "297217686717.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1771082843780.00",
+          "realization": "1412990568715.60"
+        },
+        {
+          "description": "Belanja Barang dan Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1715479513370.00",
+          "realization": "1425944765233.20"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2270547852608.00",
+          "realization": "1942965702305.80"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2449110665047.00",
+          "realization": "1795556074153.90"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "2887047562486.00",
+          "realization": "2887322955170.20"
+        },
+        {
+          "description": "Pengeluaran Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "190508718227.00",
+          "realization": "10000000000.00"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "is_provisional": false,
+      "reporting_period": "2025",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2025&provinsi=13&pemda=04",
+      "flags": [],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": "revised_penjabaran",
+        "status": "contradicts_source_label"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "5778240613863.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini. Angka DJPK justru cocok dengan basis: revised_penjabaran.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "5853455338863.00",
+                "difference": "-75214725000.00"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "5853455338863.00",
+                "difference": "-75214725000.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran",
+                "method": "ocr_vision",
+                "amount": "5778240613863.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran_amended",
+                "method": "ocr_vision",
+                "amount": "5805165037863.00",
+                "difference": "-26924424000.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "6469063922187.20",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6469063922187.15",
+                "difference": "0.05"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6469063922187.15",
+                "difference": "0.05"
+              },
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "6469063922187.15",
+                "difference": "0.05"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "7802347022025.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini. Angka DJPK justru cocok dengan basis: revised_penjabaran.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "lra_budget",
+                "method": "manual_visual_transcription",
+                "amount": "7877561747025.00",
+                "difference": "-75214725000.00"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "7877561747025.00",
+                "difference": "-75214725000.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran",
+                "method": "ocr_vision",
+                "amount": "7802347022025.00",
+                "difference": "0.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran_amended",
+                "method": "ocr_vision",
+                "amount": "7829271446025.00",
+                "difference": "-26924424000.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "6420346498037.80",
+            "derived_amount": null,
+            "status": "PASS",
+            "status_prompt02": "PASS",
+            "required_basis": "realization",
+            "explanation": "Cocok dengan 3 dokumen pembanding (toleransi Rp1.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "manual_visual_transcription",
+                "amount": "6420346498037.83",
+                "difference": "-0.03"
+              },
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "6420346498037.83",
+                "difference": "-0.03"
+              },
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "6420346498037.83",
+                "difference": "-0.03"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "0.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini. Inkonsistensi internal DJPK: total 0.00 vs jumlah sub-baris 2024106408162.00 (selisih -2024106408162.00).",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "lra_budget",
+                "method": "ocr_vision",
+                "amount": "2024106408162.00",
+                "difference": "-2024106408162.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran",
+                "method": "ocr_vision",
+                "amount": "2024106408162.00",
+                "difference": "-2024106408162.00"
+              },
+              {
+                "dataset_id": "jdih-842-pdf",
+                "basis": "revised_penjabaran_amended",
+                "method": "ocr_vision",
+                "amount": "2024106408162.00",
+                "difference": "-2024106408162.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "0.00",
+            "derived_amount": "2024532642612.00",
+            "status": "EXPLAINED_DIFFERENCE",
+            "status_prompt02": "FAIL",
+            "required_basis": "realization",
+            "explanation": "Selisih Rp-2024532642612.02 terhadap bpkad-2025-lra-na-5619 (basis 'realization'). Inkonsistensi internal DJPK: total 0.00 vs jumlah sub-baris 2024532642612.00 (selisih -2024532642612.00). Dijelaskan oleh kasus C-2025-financing: jembatan menutup selisih (lihat investigation.bridge).",
+            "case_id": "C-2025-financing",
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2025-lra-na-5619",
+                "basis": "realization",
+                "method": "ocr_vision",
+                "amount": "2024532642612.02",
+                "difference": "-2024532642612.02"
+              },
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization",
+                "method": "pdf_text_extraction",
+                "amount": "2024532642612.02",
+                "difference": "-2024532642612.02"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "1064475812263.00",
+          "realization": "1147205974076.10"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "4580981143600.00",
+          "realization": "5176194242061.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "132783658000.00",
+          "realization": "145663706050.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2202244176538.10",
+          "realization": "1839716211424.00"
+        },
+        {
+          "description": "Belanja Barang dan Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1658738902217.90",
+          "realization": "1353467753132.50"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1662938062075.00",
+          "realization": "1183970688112.40"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2278425881194.00",
+          "realization": "2043191845368.90"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "2024106408162.00",
+          "realization": "2024532642612.00"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "is_provisional": true,
+      "reporting_period": "2026-11",
+      "data_cutoff_date": "2026-11-21",
+      "djpk_source_url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=11&tahun=2026&provinsi=13&pemda=04",
+      "flags": [],
+      "budget_version": {
+        "source_label": "Data APBD Murni",
+        "inferred": null,
+        "status": "insufficient_evidence"
+      },
+      "metrics": [
+        {
+          "metric": "revenue_total",
+          "label": "Pendapatan Daerah",
+          "budget": {
+            "amount": "4389829125510.00",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "lra_ytd_budget",
+                "method": "pdf_text_extraction",
+                "amount": "4367442465561.00",
+                "difference": "22386659949.00"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "4060024218441.70",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "realization_ytd",
+            "explanation": "Cutoff berbeda: DJPK diterima SIKD 2026-11-21 (periode 2026-11), dokumen BPKAD s.d. 2026-09-21.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization_ytd",
+                "method": "pdf_text_extraction",
+                "amount": "3187804710205.28",
+                "difference": "872219508236.42"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "expenditure_total",
+          "label": "Belanja Daerah",
+          "budget": {
+            "amount": "6250324833157.30",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "lra_ytd_budget",
+                "method": "pdf_text_extraction",
+                "amount": "6300349511385.00",
+                "difference": "-50024678227.70"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "3711629977561.10",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "realization_ytd",
+            "explanation": "Cutoff berbeda: DJPK diterima SIKD 2026-11-21 (periode 2026-11), dokumen BPKAD s.d. 2026-09-21.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization_ytd",
+                "method": "pdf_text_extraction",
+                "amount": "2678450083977.08",
+                "difference": "1033179893584.02"
+              }
+            ]
+          }
+        },
+        {
+          "metric": "financing_net",
+          "label": "Pembiayaan Netto",
+          "budget": {
+            "amount": "2060495707647.30",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "original",
+            "explanation": "Tidak ada dokumen pembanding BPKAD dengan basis 'original' untuk tahun ini.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "lra_ytd_budget",
+                "method": "pdf_text_extraction",
+                "amount": "1932907045824.00",
+                "difference": "127588661823.30"
+              }
+            ]
+          },
+          "realization": {
+            "amount": "2060678507647.30",
+            "derived_amount": null,
+            "status": "NOT_VERIFIABLE",
+            "status_prompt02": "NOT_VERIFIABLE",
+            "required_basis": "realization_ytd",
+            "explanation": "Cutoff berbeda: DJPK diterima SIKD 2026-11-21 (periode 2026-11), dokumen BPKAD s.d. 2026-09-21.",
+            "case_id": null,
+            "comparators": [
+              {
+                "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+                "basis": "realization_ytd",
+                "method": "pdf_text_extraction",
+                "amount": "2060678507647.34",
+                "difference": "-0.04"
+              }
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "description": "PAD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "1106241144710.00",
+          "realization": "1035837679548.70"
+        },
+        {
+          "description": "TKDD",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "3151834060000.00",
+          "realization": "2948915420393.00"
+        },
+        {
+          "description": "Pendapatan Lainnya",
+          "category": "revenue",
+          "parent": "Pendapatan Daerah",
+          "budget": "131753920800.00",
+          "realization": "75271118500.00"
+        },
+        {
+          "description": "Belanja Pegawai",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "2086173610135.40",
+          "realization": "1526641009003.00"
+        },
+        {
+          "description": "Belanja Barang dan Jasa",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1495094283703.30",
+          "realization": "942798952045.08"
+        },
+        {
+          "description": "Belanja Modal",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1408230668578.30",
+          "realization": "459208168097.00"
+        },
+        {
+          "description": "Belanja Lainnya",
+          "category": "expenditure",
+          "parent": "Belanja Daerah",
+          "budget": "1260826270740.30",
+          "realization": "782981848416.00"
+        },
+        {
+          "description": "Penerimaan Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "2073250066761.30",
+          "realization": "2073432866761.30"
+        },
+        {
+          "description": "Pengeluaran Pembiayaan Daerah",
+          "category": "financing",
+          "parent": "Pembiayaan Daerah",
+          "budget": "12754359114.00",
+          "realization": "12754359114.00"
+        }
+      ]
+    }
+  ],
+  "reconciled_realization_series": {
+    "rule": "Hanya nilai realisasi berstatus PASS atau EXPLAINED_DIFFERENCE; tidak ada interpolasi.",
+    "points": [
+      {
+        "year": 2021,
+        "revenue_total": "5904101073579.00",
+        "expenditure_total": "5086919540150.00",
+        "financing_net": "2010515528369.00"
+      },
+      {
+        "year": 2022,
+        "revenue_total": "5767294392548.70",
+        "expenditure_total": "5378042311460.00",
+        "financing_net": "2828546727244.80"
+      },
+      {
+        "year": 2023,
+        "revenue_total": null,
+        "expenditure_total": null,
+        "financing_net": null
+      },
+      {
+        "year": 2024,
+        "revenue_total": "5724240563400.00",
+        "expenditure_total": "6577457110408.50",
+        "financing_net": "2877322955170.20"
+      },
+      {
+        "year": 2025,
+        "revenue_total": "6469063922187.20",
+        "expenditure_total": "6420346498037.80",
+        "financing_net": "2024532642612.00",
+        "notes": [
+          "Pembiayaan Netto: nilai turunan DJPK (penerimaan − pengeluaran), lihat kasus C-2025-financing"
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "year": 2023,
+        "metric": "revenue_total",
+        "status": "FAIL",
+        "reason": "Selisih Rp-735662186646.90 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization')."
+      },
+      {
+        "year": 2023,
+        "metric": "expenditure_total",
+        "status": "FAIL",
+        "reason": "Selisih Rp-223276820758.25 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization')."
+      },
+      {
+        "year": 2023,
+        "metric": "financing_net",
+        "status": "FAIL",
+        "reason": "Selisih Rp-21991938.30 terhadap bpkad-2023-lra-perubahan-4747 (basis 'realization')."
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "A-2023-realization",
+      "title": "Realisasi APBD 2023: DJPK lebih rendah dari LRA BPKAD",
+      "investigation_status": "basis_identified_amount_unexplained",
+      "findings": [
+        "Tiga dokumen BPKAD independen menyatakan realisasi 2023 yang sama: LRA 2023 (lampiran Perda), Perda Nomor 1 Tahun 2024 tentang Pertanggungjawaban APBD 2023 (Pasal 3), dan kolom 'Realisasi 2023' pada LRA 2024.",
+        "DJPK menyimpan seri bulanan kumulatif 2023 (periode 1–12, 11 berkas berbeda). Angka 'Desember' DJPK adalah kiriman bulanan terakhir, bukan angka final Perda.",
+        "Pembanding: untuk 2024 dan 2025 DJPK juga menyimpan seri bulanan, tetapi angka Desembernya sama dengan LRA final. Untuk 2021 dan 2022 DJPK hanya menyimpan satu set data tahunan yang sama dengan LRA.",
+        "Selisih tersebar di hampir semua komponen (bukan satu pos), konsisten dengan cutoff kiriman yang lebih awal daripada penutupan buku; Belanja Bagi Hasil identik.",
+        "Penyebab per komponen tidak dinyatakan oleh dokumen sumber mana pun; karena itu status tetap FAIL."
+      ],
+      "keys": [
+        {
+          "fiscal_year": 2023,
+          "record_type": "realization",
+          "metric": "revenue_total"
+        },
+        {
+          "fiscal_year": 2023,
+          "record_type": "realization",
+          "metric": "expenditure_total"
+        },
+        {
+          "fiscal_year": 2023,
+          "record_type": "realization",
+          "metric": "financing_net"
+        },
+        {
+          "fiscal_year": 2023,
+          "record_type": "realization",
+          "metric": "financing_receipts"
+        }
+      ]
+    },
+    {
+      "case_id": "B-2024-budget-version",
+      "title": "Anggaran 2024: label DJPK 'Murni' vs angka anggaran LRA",
+      "investigation_status": "label_mismatch_confirmed",
+      "findings": [
+        "Ketiga total anggaran DJPK 2024 sama persis dengan kolom 'Anggaran 2024' pada LRA 2024 (lampiran Perda Nomor 10 Tahun 2025).",
+        "Ketiganya berbeda dari Perda APBD induk 2024 (Ringkasan Perda APBD, Perda Nomor 6 Tahun 2023) dan dari Ringkasan APBD Perubahan 2024.",
+        "Selisih Perubahan → anggaran LRA pada pendapatan dan belanja tidak dijelaskan oleh dokumen yang tersedia (kemungkinan pergeseran melalui Perbup setelah Perda Perubahan; belum diverifikasi).",
+        "Kesimpulan: ketidaksesuaian label, bukan inkonsistensi angka. Label DJPK tidak diubah; versi hasil inferensi dicatat terpisah.",
+        "Kenaikan dari APBD Perubahan ke anggaran LRA identik pada pendapatan dan belanja (lihat jembatan), sehingga pembiayaan netto tidak berubah; ini konsisten dengan penyesuaian berimbang setelah Perda Perubahan, tetapi dokumen penyesuaiannya belum ditemukan."
+      ],
+      "keys": [
+        {
+          "fiscal_year": 2024,
+          "record_type": "budget",
+          "metric": "revenue_total"
+        },
+        {
+          "fiscal_year": 2024,
+          "record_type": "budget",
+          "metric": "expenditure_total"
+        },
+        {
+          "fiscal_year": 2024,
+          "record_type": "budget",
+          "metric": "financing_net"
+        }
+      ]
+    },
+    {
+      "case_id": "C-2025-financing",
+      "title": "Pembiayaan 2025: total DJPK 0 sementara penerimaan Rp2,02 T",
+      "investigation_status": "aggregate_not_populated",
+      "findings": [
+        "Baris puncak 'Pembiayaan Daerah' DJPK 2025 bernilai 0 baik untuk anggaran maupun realisasi.",
+        "Baris anak 'Penerimaan Pembiayaan Daerah' DJPK berisi penerimaan bruto; baris 'Pengeluaran Pembiayaan Daerah' tidak ada pada tabel DJPK 2025.",
+        "LRA 2025 (BPKAD) dan kolom 'Realisasi 2025' LRA berjalan 2026: penerimaan pembiayaan 2.024.532.642.612,02, pengeluaran pembiayaan 0,00, pembiayaan netto 2.024.532.642.612,02.",
+        "Karena pengeluaran = 0, pembiayaan netto = penerimaan bruto. Penerimaan bruto dan pembiayaan netto tetap dicatat sebagai ukuran berbeda; kesamaan nilainya hanya berlaku karena pengeluaran nol."
+      ],
+      "keys": [
+        {
+          "fiscal_year": 2025,
+          "record_type": "realization",
+          "metric": "financing_net"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "dataset_id": "bpkad-2021-lra-perubahan-3676",
+      "title": "Laporan Realisasi Anggaran (LRA) 2021 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IllHU05oOThWNk5oL3lNck95MnpnM0E9PSIsInZhbHVlIjoiWEREcWY3cWR3T0taWlRycGxUL2d2Zz09IiwibWFjIjoiOWU3YWQxN2JmYTg1NTM5NTJhMmYwMzUyYzU4M2JjNzY4YTM5MDA4ZTQ1ZmE2MWY0MjhlNDY4OTgxYzEzMGEwOSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2021-ringkasan_perda_apbd-induk-3689",
+      "title": "Ringkasan Perda APBD 2021 (Induk)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6InB4TFU3c0NSS01VcCtqOEVsL1RobWc9PSIsInZhbHVlIjoiQjdSUnp4YkJQM05SZEJMR3dlR3Vpdz09IiwibWFjIjoiNGNjMjk1MjExOWU1NGM2MWJmY2NjM2E4ZmExZGRhYzg1MThmYWI2Yjc4NjZmYjgxMzIyMDM4NDJlM2NjMjE0YiIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2021-ringkasan_perda_apbd-perubahan-3690",
+      "title": "Ringkasan Perda APBD 2021 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IlJOdjg4azFydmlBK0R3ZmNrYTQ1R3c9PSIsInZhbHVlIjoiaVlNU3A1eDk5L2NWUFRIbUJjNDFOUT09IiwibWFjIjoiZGZiODc5NDY4NGJjNmUzNWUxZGU3NWQzZTY3NTE4Njc1ZjE4MGJiYzI1NjQxMzQxYTE0ZDAwMGQyMmEyODNlYyIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2022-lra-perubahan-4144",
+      "title": "Laporan Realisasi Anggaran (LRA) 2022 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IkNRSEI2cjRoMnJ3MzJ6c2lMZVh4eFE9PSIsInZhbHVlIjoiMVJSTUROd1pqcTVLUEIrbjZ6ZGNydz09IiwibWFjIjoiOWU3NTlmNjFlODU1ZGEwZDM3MjgwY2UwNjQ0OTM4MDlkODc1MTdjZTRlNTg0YjI2ZmY5Zjc0M2JjNzU2MThlMSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2022-perda_pertanggungjawaban_apbd-perubahan-4161",
+      "title": "Penetapan Perda Pertanggunjawaban Pelaksanaan APBD 2022 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6Ing2eTVqd0t3b2hXOGZzb1ozR2ZmOGc9PSIsInZhbHVlIjoiRlYxbkVlaExUOTBYRWtJdlJlUmtMQT09IiwibWFjIjoiY2RlOTY3NTVhZDBhYWE0OTBiYTcxNjhkZWQ1YTQ3YWZmOGMwYWE1OTc2MzY5NGJiZWJjMjQyMzNlZGMyZWJlNSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2022-ringkasan_perda_apbd-induk-4158",
+      "title": "Ringkasan Perda APBD 2022 (Induk)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6Ik53ZWJmR0FIZkFIQncrTlhCRUxGUFE9PSIsInZhbHVlIjoibkMxQzRmUTl6QVE2QTFlRWpvQkJ4Zz09IiwibWFjIjoiOTY0YjBkNmExYjA2MzY2MWJhNzgwOGM3YzYyM2E3ZjBmZWE3OGMyMDE2YzIzNGQ5YWIxYTA2NmVkOWM1YWI5OCIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2022-ringkasan_perda_apbd-perubahan-4159",
+      "title": "Ringkasan Perda APBD 2022 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6InF1YlN0anVXYWs1YkQ3VjA3ZUdBN0E9PSIsInZhbHVlIjoialh3MmxGZURwWDQzTUJpMklDbTVoUT09IiwibWFjIjoiYzY5ZmM3MzRmYTM5MGJlNGFhOWMyYjg5YTFlZDZmYTI5OWMwMGY0ZWMwZjc3ZmJjYjEyNWIxNDExYjgwMDgwYiIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2023-lra-perubahan-4747",
+      "title": "Laporan Realisasi Anggaran (LRA) 2023 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IjdXdjVmaWgyeUFiZ2RVM1BZTTFXK1E9PSIsInZhbHVlIjoibWhvZC9aWTNQcE9xRGxza3kvZTlQZz09IiwibWFjIjoiYjMyNjQwZDI1YjgyYjFlOGU2MDM2YTVhOThiOGNmZGUzZWRkZmY3NjRkNTQ1N2U5ZDk5ODAwMDNhMDNlMTM4OSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2023-perda_pertanggungjawaban_apbd-perubahan-4760",
+      "title": "Penetapan Perda Pertanggunjawaban Pelaksanaan APBD 2023 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IlNuYXVIcm1Ed01CbmpwUlNGZUF4VVE9PSIsInZhbHVlIjoidnpCWTZjZTB0cU1ibnJqcGpjakI4UT09IiwibWFjIjoiOWViZTA5MWYzNjAwNDY4MDY5YTZmMDFhMTU1Yjk1MjljYThhN2UyMTVlZjRkMmMxZGMyZjcxZWZhM2VjNWU0ZCIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2023-ringkasan_perda_apbd-induk-4757",
+      "title": "Ringkasan Perda APBD 2023 (Induk)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IlJzZXFLTWhwWW1kSlB1Y0M3L1Rucmc9PSIsInZhbHVlIjoiL0JCNWk5cW12d3dzaWN2MWxaRzV6QT09IiwibWFjIjoiZmYyZmJhNmEyZjJjNGQ5ODc4NWQ1MmRhNGVjNWEwYjAyMDgzODExY2ZmOTkwOTk1NTJiM2VmYjc0MDhmNjU2MSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2023-ringkasan_rka_perubahan_apbd-perubahan-4907",
+      "title": "Ringkasan RKA Perubahan APBD 2023 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6InhSd3NWMkMwbVpvQnZNTGFIbWFDNnc9PSIsInZhbHVlIjoicDNQRElET0RHalg5eVUvK1ZIU2lpZz09IiwibWFjIjoiMWQzODc4OGFmMjgxM2M5YWUzM2I1MGJlYjYxMzg2NjNiMTc2MjFiNTAwYjE1NTAyMmUzYmYyMmY4YWNkYWIxOCIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2024-lra-na-5160",
+      "title": "Laporan Realisasi Anggaran (LRA) 2024",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IjlZQUlCTzIzVXNDNnF2R3JQMk9lRXc9PSIsInZhbHVlIjoiS0srcXBwR1V6a2NSa0xxRjN2bGhJZz09IiwibWFjIjoiZWQ3ZDFlNDk1ZWRiZjFhOGMwOTdjMTdmZDYyNjU4ZWRkNDkyYzY1ZjAzNmMxNTk5M2JhNmJkMGE0ZjM2NDg3NCIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2024-ringkasan_perda_apbd-induk-5169",
+      "title": "Ringkasan Perda APBD 2024 (Induk)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6InlvQityUURoL3BWOFJPc2UwVGN2Snc9PSIsInZhbHVlIjoiN3JHbUkyUHdlcDJ2SC9UbXpoQks3Zz09IiwibWFjIjoiMTZlZTk3MDAwMTU2YWYyYTYxYTM3MjJjNzBkZWI0ZThkZTBkN2U2OTMzZDExM2VlMzUzZmI5MjdhMDliNDM5ZiIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2024-ringkasan_rka_perubahan_apbd-perubahan-5247",
+      "title": "Ringkasan RKA Perubahan APBD 2024 (Perubahan)",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6IjE0QlU2ZVFQamNDaE5tWkE0cUpSTVE9PSIsInZhbHVlIjoibkNKb3IrRXM0bXJGL1BiMFNxcXlNUT09IiwibWFjIjoiMDBkZmRlNGViNTg2YzllNzBhNjNmZDNkZTlhM2MyZGM4MTJjNzhmOGM1YTQ4ZjRkZmU4YjkxYjI0MmMxMzliNiIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2025-lra-na-5619",
+      "title": "Laporan Realisasi Anggaran (LRA) 2025",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6ImhJVEZSUEc3cUFFWTF6RHl6Qi9EaFE9PSIsInZhbHVlIjoiZEZxVVZkd1JZN1MxWTkwZ1YzbXFCdz09IiwibWFjIjoiY2Y2OTczNDFhNzNiYTFjYzY1ZmY5NDNmZmRkY2MzMjJlNzNjNzcwNzI1NDI4OWU4MTAzODAyYjM0NDM1YjFmMSIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "bpkad-2026-lra_berjalan-na-5691",
+      "title": "Laporan Realisasi Anggaran (LRA) Berjalan 2026",
+      "url": "https://bpkad.bojonegorokab.go.id/transparansi/viewpdf/eyJpdiI6Im14L1c4UlFNbXcrc21HbEh2Y1JWMkE9PSIsInZhbHVlIjoiS1J0SHJaMGd4RlFqcnRNbytvSTZHZz09IiwibWFjIjoiMDQ5MzU0ZDdiOTkyYTRjNmZlYjNmNGZjNmY1YmQ1NGQ0M2Q4NTA5ZDBjMzQxMDI1NTU0MTU4ZjI3NzUwYzQ1NyIsInRhZyI6IiJ9",
+      "source_id": "bpkad-bojonegoro"
+    },
+    {
+      "dataset_id": "djpk-postur-2021-p12-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2021 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2021&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "djpk-postur-2022-p12-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2022 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2022&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "djpk-postur-2023-p12-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2023 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2023&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "djpk-postur-2024-p12-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2024 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2024&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "djpk-postur-2025-p12-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2025 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2025&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "djpk-postur-2026-p11-xls",
+      "title": "DJPK SIKD Postur APBD Kab. Bojonegoro 2026 (ekspor XLS)",
+      "url": "https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=11&tahun=2026&provinsi=13&pemda=04",
+      "source_id": "djpk-sikd-apbd"
+    },
+    {
+      "dataset_id": "jdih-842-pdf",
+      "title": "Perbup Bojonegoro Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Perbup 28/2025 tentang Penjabaran Perubahan APBD 2025",
+      "url": "https://jdih.bojonegorokab.go.id/storage/produk-hukum/2025_49.pdf",
+      "source_id": "jdih-bojonegoro"
+    }
+  ]
+}

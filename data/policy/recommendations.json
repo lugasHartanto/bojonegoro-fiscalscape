@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-12-04T07:33:34+00:00",
+  "source": "policy-brief/manuscript.md, bagian Rekomendasi Kebijakan",
+  "manuscript_sha256": "ad4e529449bf1c55b8caa9135707914c4b3a2846f20b12fadffefc312427ce8b",
+  "status": "usulan penulis; naskah belum disetujui penulis dan belum dikirim ke panitia",
+  "blocks": [
+    {
+      "type": "h3",
+      "text": "3.1 Alternatif"
+    },
+    {
+      "type": "table",
+      "header": [
+        "Kriteria",
+        "A. Reprioritisasi anggaran terarah",
+        "B. Pemantauan fiskal–pembangunan terpadu",
+        "C. Pembangunan inklusif berbasis wilayah"
+      ],
+      "rows": [
+        [
+          "Mekanisme",
+          "Menggeser pagu ke program dengan sasaran hasil jelas",
+          "Pemetaan ke prioritas daerah, indikator hasil, dan lembar penelaahan di siklus yang ada",
+          "Memeringkat dan menyasar kecamatan/desa berkebutuhan sosial-ekonomi tertinggi"
+        ],
+        [
+          "Kekuatan bukti (penilaian penulis)",
+          "Terbatas: komposisi belanja hanya menjelaskan sebagian variasi hasil (Rafi'i & Solihin, 2026), dan efek di Bojonegoro belum dapat ditentukan",
+          "Sedang di luar Bojonegoro: informasi kinerja lebih dipakai bila mutunya baik (Azam & Bouckaert, 2025) dan oleh pejabat eksekutif (Guzmán, 2022). Efek lokal belum dapat ditentukan",
+          "Belum dapat ditentukan untuk pemeringkatan wilayah: indikator hasil tingkat desa tidak tersedia dalam data yang ditelaah"
+        ],
+        [
+          "Kelayakan (penilaian penulis)",
+          "Sedang, bergantung pada ruang anggaran yang benar-benar tersedia",
+          "Relatif tinggi karena memakai tahapan yang sudah ada",
+          "Belum dapat ditentukan tanpa data desa"
+        ],
+        [
+          "Risiko",
+          "Memindahkan dana tanpa bukti",
+          "Laporan formalitas (Salomo & Rahmayanti, 2023)",
+          "Salah sasaran"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "**Pilihan penulis.** B dipakai sebagai mekanisme, sedangkan A hanya salah satu kemungkinan keluarannya karena pagu dapat naik, tetap, ditunda, atau turun sesuai bukti. Yang ditunda dari C adalah pemeringkatan wilayah berkebutuhan sosial-ekonomi tertinggi, karena indikator tingkat desa belum tersedia. Seleksi lokasi teknis uji coba tetap dapat disiapkan dengan syarat teknis di 3.2, bukan dengan peringkat kebutuhan wilayah, besarnya belanja, atau peta APBDes. B saja tidak menyentuh ekonomi riil, sehingga diuji pada satu paket di sektor yang terkait dengan kemampuan yang sudah ada. Pengalaman negara kaya sumber daya di Afrika menunjukkan diversifikasi sulit dan cenderung lebih realistis bila diarahkan ke kegiatan yang terkait dengan kemampuan yang ada (Ross & Werker, 2024)."
+    },
+    {
+      "type": "h3",
+      "text": "3.2 Rangkaian keputusan yang direkomendasikan"
+    },
+    {
+      "type": "para",
+      "text": "**Rekomendasi utama.** Pada siklus perencanaan 2027 untuk APBD 2028, pemerintah daerah menguji penelaahan belanja berbasis hasil pada paket pertanian terpilih, kemudian melaksanakan rehabilitasi irigasi tersier dan penanganan JUT hanya pada lokasi yang lolos verifikasi kebutuhan dan kesiapan, yaitu ketersediaan air, kewenangan, pendanaan, dan pemeliharaan. Pembenahan proses anggaran dan uji coba pertanian merupakan satu rangkaian: temuan → pemeriksaan kebutuhan → pilihan intervensi → keputusan pagu → pelaksanaan → evaluasi → keputusan lanjut."
+    },
+    {
+      "type": "para",
+      "text": "**Mengapa pertanian.** Pertanian dipilih sebagai kandidat uji coba, bukan karena terbukti memberi manfaat tertinggi (analisis perbandingan antarsektor belum dilakukan), melainkan karena kontribusi ekonominya (12,87% PDRB 2025), program irigasi dan JUT beserta indikatornya yang sudah ada di APBD, serta peluang menghubungkan layanan air dan angkut dengan hasil usaha tani. Fokus Musrenbang RKPD 2027 pada pertanian, kesehatan, serta tata kelola air dan lingkungan (Pemerintah Kabupaten Bojonegoro, 2026) menunjukkan kesesuaian agenda, bukan penetapan program atau pagu. Kebaruan usulan terletak pada pemilihan lokasi berbasis hambatan yang diverifikasi, penautan kegiatan lintas OPD, pengukuran manfaat ekonomi petani, dan penggunaan hasil evaluasi dalam keputusan anggaran berikutnya."
+    },
+    {
+      "type": "para",
+      "text": "**Komponen 1 — Lembar penelaahan belanja berbasis hasil di siklus yang ada.** Lembar ini adalah bahan kerja dalam tahapan perencanaan dan evaluasi yang diatur Permendagri Nomor 86 Tahun 2017, tanpa aplikasi atau kewenangan baru. Bappeda mengoordinasikan penyusunannya, OPD teknis memberi masukan sesuai kewenangan, BPKAD/TAPD memeriksa pendanaan, dan keputusan tetap pada forum serta pejabat yang berwenang. Formatnya satu halaman per paket, dengan rincian teknis yang sudah ada sebagai pendukung, dan menjawab: (1) masalah layanan apa yang diperbaiki, (2) siapa dan lokasi mana yang menerima manfaat, (3) mengapa pemeliharaan, rehabilitasi, penanganan JUT, atau penundaan dipilih, (4) berapa kebutuhan biaya dan dari sumber apa, (5) hasil apa yang diukur, (6) mengapa pagu dipertahankan, ditambah, dikurangi, atau ditunda, serta (7) apa syarat pelaksanaan dan keputusan berikutnya. Indikator hasil ekonomi dan layanan ditetapkan pada tingkat paket. Setiap subkegiatan dalam paket mencatat keluaran, penerima manfaat, lokasi, biaya, dan kontribusinya terhadap indikator hasil paket, serta dipetakan ke prioritas daerah yang telah ditetapkan dengan satu prioritas primer dan prioritas sekunder bila relevan menurut aturan tertulis. Lima dimensi analitis naskah ini hanya alat diagnosis, bukan label resmi. Item bernilai besar yang belum dapat diklasifikasikan ditelaah manusia dan ketidakpastiannya dicatat. Pemetaan disimpan sebagai lembar pendamping berkode subkegiatan SIPD dan diintegrasikan ke SIPD hanya bila fitur dan kewenangannya tersedia. Ringkasan lembar dapat dipublikasikan."
+    },
+    {
+      "type": "para",
+      "text": "**Komponen 2 — Uji coba irigasi tersier dan JUT di lokasi yang lolos verifikasi kebutuhan dan kesiapan.** Dinas Ketahanan Pangan dan Pertanian dan Dinas Pekerjaan Umum Sumber Daya Air menyaring calon lokasi di daerah irigasi kewenangan kabupaten. Pembagian tugas atas jaringan tersier dan JUT mengikuti status aset dan skema yang berlaku di tiap lokasi, bukan diasumsikan. Peta APBDes atau besarnya belanja tidak dipakai sendiri untuk menentukan kebutuhan. Komponen dipilih menurut hambatan lokal, bukan diberikan sekaligus di semua lokasi:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Syarat lokasi:** (1) kerusakan atau hambatan layanan terdokumentasi, (2) air tersedia dan distribusinya layak diperbaiki, (3) luas layanan dan penerima manfaat dapat diukur, (4) petani kecil dan penggarap diperhitungkan, (5) status aset, lahan, dan kewenangan jelas, (6) pendanaan layak dan tidak tumpang tindih, (7) perkumpulan petani pemakai air dan pemeliharaan siap, serta (8) data dasar dan mekanisme pemantauan tersedia, sedangkan kelompok pembanding disiapkan apabila evaluasi menggunakan pendekatan kuasi-eksperimental.",
+        "**Kerusakan saluran →** pemeliharaan atau rehabilitasi jaringan tersier, bukan jaringan atau bendungan baru. Studi nasional menemukan rehabilitasi tersier menaikkan produktivitas padi, terutama bila input pelengkap, tenaga kerja, mekanisasi, embung, dan kredit tersedia (Sandria & Riyanto, 2026).",
+        "**Hambatan angkut →** peningkatan mutu permukaan atau pemeliharaan ruas JUT yang menghubungkan lahan layanan dengan titik pengumpulan. Di Jawa-Bali, mutu permukaan jalan desa lebih menentukan transformasi ekonomi desa daripada akses roda empat (Kamaludin & Qibthiyyah, 2022), dan pemeliharaan jalan nasional di Indonesia memberi imbal hasil tinggi bagi lapangan kerja dan pendapatan (Gertler et al., 2024). Bukti tersebut mendukung mekanisme perbaikan akses, tetapi tidak digunakan untuk memperkirakan besaran manfaat penanganan JUT di Bojonegoro.",
+        "**Kekurangan layanan pendukung →** penautan penyuluhan, mekanisasi, atau informasi akses kredit dari program yang sudah ada. Kredit adalah pilihan petani, bukan syarat atau kewajiban berutang.",
+        "**Pengaman lingkungan di semua lokasi:** penyaringan neraca air musim kemarau dan tidak ada perluasan ke wilayah tertekan air, karena separuh perluasan irigasi dunia terjadi di wilayah tertekan air (Mehta et al., 2024) dan efisiensi lapangan tidak menjamin penghematan air di tingkat DAS (Santini et al., 2025), serta pengelolaan residu tanaman, karena akses jalan dapat mendorong pembakaran residu (Garg et al., 2024)."
+      ]
+    },
+    {
+      "type": "para",
+      "text": "**Pembiayaan.** Pagu disusun berurutan: (1) menelaah portofolio kegiatan irigasi, JUT, dan layanan pertanian yang sudah ada, (2) memeriksa kontrak, kewajiban, keterikatan dana termasuk SiLPA terikat, dan tumpang tindih, (3) menyusun kebutuhan biaya teknis dan pemeliharaan per lokasi, lalu (4) mengajukan pagu sesuai ruang anggaran yang benar-benar tersedia dalam KUA-PPAS 2028. Naskah ini tidak menetapkan persentase atau nominal realokasi."
+    },
+    {
+      "type": "table",
+      "header": [
+        "Unsur uji coba",
+        "Rancangan"
+      ],
+      "rows": [
+        [
+          "Mekanisme",
+          "Hipotesis: air irigasi yang andal di tingkat tersier dan JUT yang lebih baik menaikkan indeks pertanaman dan menurunkan biaya angkut, bila input pelengkap tersedia"
+        ],
+        [
+          "Keluaran (tingkat subkegiatan)",
+          "Panjang/luas saluran tersier dan ruas JUT yang ditangani serta kondisi fungsionalnya, bukan jumlah kegiatan (inspeksi teknis per tahap pekerjaan), ditambah penerima manfaat, lokasi, dan biaya setiap subkegiatan"
+        ],
+        [
+          "Layanan air dan angkut (tingkat paket)",
+          "Luas layanan (ha) yang menerima air sesuai jadwal dan jumlah gangguan layanan per musim (catatan operasi dan perkumpulan petani pemakai air). Biaya angkut (Rp/ton) dan waktu tempuh dari lahan ke titik pengumpulan yang sama (survei petani per musim)"
+        ],
+        [
+          "Usaha tani dan inklusivitas (tingkat paket dan penerima manfaat)",
+          "Produktivitas (ton/ha) dan margin setelah biaya produksi (Rp/ha) per musim tanam (survei petani sampel). Cakupan petani kecil dan penggarap serta sebaran manfaat hulu–hilir saluran"
+        ],
+        [
+          "Lingkungan",
+          "Kesesuaian penggunaan air dengan ketersediaan musim kemarau, tanpa perluasan ke wilayah tertekan air, serta praktik pengelolaan residu (pemantauan per musim)"
+        ],
+        [
+          "Penanggung jawab penyiapan",
+          "Bappeda mengoordinasikan perencanaan dan penelaahan. BPKAD/TAPD memeriksa pendanaan dan menyiapkan pembahasan anggaran sesuai kewenangan. Dinas Ketahanan Pangan dan Pertanian dan Dinas PU Sumber Daya Air memverifikasi kebutuhan, melaksanakan, dan memelihara sesuai status aset dan skema. BRIDA/peneliti merancang pengukuran dan evaluasi. Keputusan formal tetap pada forum dan pejabat yang berwenang"
+        ],
+        [
+          "Asumsi dan risiko",
+          "Air cukup, perkumpulan petani pemakai air aktif, dan pengadaan tepat waktu. Cuaca dan harga dapat menutupi efek"
+        ],
+        [
+          "Desain evaluasi",
+          "Kriteria penilaian dan target numerik ditetapkan setelah data dasar tersedia dan sebelum intervensi. Pendekatan kuasi-eksperimental seperti selisih-dalam-selisih hanya dipakai bila tersedia data pra-intervensi, pembanding layak, pemeriksaan tren awal, serta penanganan intervensi lain dan limpahan manfaat. Tanpa syarat identifikasi yang memadai, hasil dilaporkan secara deskriptif tanpa klaim dampak kausal. Bila BRIDA ikut merancang, penilaian akhir dilakukan tim terpisah atau ditelaah pihak eksternal"
+        ],
+        [
+          "Aturan keputusan",
+          "Masuk pelaksanaan: kebutuhan, air, kewenangan, pendanaan, dan pemeliharaan memenuhi syarat. Perbaiki: pelaksanaan atau layanan belum berfungsi sesuai rancangan, tetapi hambatannya dapat ditangani. Perluas: bukti menunjukkan manfaat memadai dibanding biaya, manfaat menjangkau kelompok sasaran, risiko lingkungan terkendali, serta pendanaan dan pemeliharaan tersedia. Lanjutkan pengamatan: bukti belum cukup untuk memutuskan perluasan. Tunda/hentikan: syarat pokok tidak terpenuhi atau risiko tidak dapat ditangani."
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Tinjauan atas irigasi skala kecil menemukan bukti kontribusinya terhadap penurunan kemiskinan tidak konsisten (Mupaso et al., 2023), sehingga uji coba tidak mengklaim kenaikan produksi, pendapatan, atau penurunan kemiskinan sebelum dievaluasi. Perubahan pagu bukan ukuran keberhasilan. Keberhasilan proses adalah keputusan, termasuk mempertahankan atau menunda pagu, yang alasan dan buktinya terdokumentasi."
+    },
+    {
+      "type": "h3",
+      "text": "3.3 Titik keputusan dalam siklus anggaran"
+    },
+    {
+      "type": "table",
+      "header": [
+        "Tahapan yang sudah ada",
+        "Yang ditambahkan oleh lembar penelaahan",
+        "Penyiap/penelaah → pengambil keputusan"
+      ],
+      "rows": [
+        [
+          "RKPD",
+          "Paket pertanian dipetakan ke prioritas daerah (primer/sekunder) dengan indikator hasil ekonomi dan layanan pada tingkat paket",
+          "Bappeda → kepala daerah"
+        ],
+        [
+          "KUA-PPAS",
+          "Pagu indikatif dibahas dengan lembar penelaahan dan alasan pagu naik, tetap, ditunda, atau turun",
+          "TAPD → kepala daerah dan DPRD"
+        ],
+        [
+          "RKA",
+          "Setiap subkegiatan dalam paket mempunyai keluaran dan kontribusi yang jelas terhadap indikator hasil paket, dan lokasinya lolos verifikasi kebutuhan dan kesiapan",
+          "OPD, Bappeda → TAPD"
+        ],
+        [
+          "APBD",
+          "Rekap belanja paket per prioritas tersedia sebagai bahan pembahasan",
+          "TAPD → kepala daerah dan DPRD"
+        ],
+        [
+          "Perubahan APBD",
+          "Tinjauan tengah tahun memakai realisasi, indikator uji coba, dan SiLPA yang telah dipilah antara terikat dan bebas",
+          "TAPD → kepala daerah dan DPRD"
+        ],
+        [
+          "Evaluasi kinerja yang ada (evaluasi RKPD, LKjIP)",
+          "Lembar penelaahan menjadi bahan evaluasi, tidak menggantikannya",
+          "Bappeda, Inspektorat → kepala daerah"
+        ],
+        [
+          "Pemilihan kegiatan irigasi dan JUT",
+          "Komponen dipilih menurut hambatan lokal dan hanya di lokasi yang lolos syarat",
+          "Dinas PU Sumber Daya Air, Dinas Ketahanan Pangan dan Pertanian (sesuai status aset) → melalui RKA dan APBD"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "3.4 Peta jalan 2027–2029"
+    },
+    {
+      "type": "table",
+      "header": [
+        "Fase",
+        "Kegiatan",
+        "Keluaran",
+        "Indikator",
+        "Ketergantungan dan risiko"
+      ],
+      "rows": [
+        [
+          "2027 — Penyiapan (siklus perencanaan APBD 2028)",
+          "Penetapan tim kerja sesuai kewenangan, verifikasi kebutuhan dan penelaahan program yang ada, seleksi lokasi dengan syarat di 3.2, pengukuran data dasar, serta penyusunan usulan RKPD dan KUA-PPAS 2028",
+          "Pedoman pemetaan, daftar lokasi lolos/tidak lolos beserta alasannya, data dasar, serta lembar penelaahan dan usulan pagu",
+          "Data dasar tersedia sebelum KUA-PPAS 2028, kriteria penilaian ditetapkan, dan alasan pagu terdokumentasi",
+          "Akses SIPD dan data daerah irigasi, kepastian status aset, serta tinjauan manusia atas klasifikasi"
+        ],
+        [
+          "2028 — Pelaksanaan (APBD 2028)",
+          "Pekerjaan sesuai kesiapan teknis dan kalender tanam, pemantauan layanan, biaya, usaha tani, dan lingkungan, serta pemakaian ulang lembar penelaahan untuk KUA-PPAS 2029",
+          "Pekerjaan berfungsi dan data musim tanam pertama tersedia",
+          "Kondisi fungsional, luas layanan sesuai jadwal, dan biaya angkut per ton",
+          "Jadwal pengadaan, ketersediaan air, dan beban OPD"
+        ],
+        [
+          "2029 — Evaluasi dan keputusan lanjut",
+          "Evaluasi atas musim tanam yang telah teramati oleh tim terpisah dari perancang atau dengan penelaahan eksternal, lalu keputusan menurut aturan di 3.2",
+          "Laporan evaluasi dan keputusan tertulis beserta alasannya",
+          "Produktivitas, margin, cakupan petani kecil, risiko lingkungan, dan kelengkapan dokumentasi keputusan",
+          "Musim teramati mungkin belum cukup untuk kesimpulan final sehingga pengamatan dilanjutkan. Cuaca, harga, dan perubahan kebijakan"
+        ]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Target proses yang diusulkan untuk dibahas: paket uji coba memiliki indikator hasil tingkat paket dan alasan pagu tertulis pada RKA 2028, setiap subkegiatan di dalamnya mempunyai keluaran dan kontribusi yang jelas terhadap indikator hasil paket, dan item bernilai besar yang belum dapat diklasifikasikan ditelaah manusia dengan ketidakpastian yang tercatat, tanpa memaksa semua item masuk kategori. Target hasil numerik ditetapkan setelah data dasar tersedia."
+    },
+    {
+      "type": "para",
+      "text": "**Risiko utama dan mitigasi.** Formalisme diatasi dengan mengikat lembar penelaahan pada jadwal KUA-PPAS dan mengevaluasi pemakaiannya. Klasifikasi yang diperdebatkan ditangani dengan aturan terbuka dan tinjauan manusia. Ruang anggaran yang menyempit bila DBH turun diantisipasi dengan opsi untuk beberapa skenario pendapatan. Tekanan air dan polusi ditangani dengan pengaman di 3.2, dan lokasi yang tidak memenuhi syarat ditunda, bukan dipaksakan. Yang dapat diharapkan adalah keputusan anggaran yang lebih terinformasi dan bukti lokal tentang satu intervensi produktif. Seluruh data, aturan klasifikasi, tinjauan literatur, dan audit angka tersedia di pendamping riset Bojonegoro FiscalScape, alat riset penulis dan bukan sistem resmi pemerintah daerah."
+    }
+  ]
+}

@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-04T07:33:34+00:00",
-  "source": "policy-brief/manuscript.md, bagian Rekomendasi Kebijakan",
-  "manuscript_sha256": "ad4e529449bf1c55b8caa9135707914c4b3a2846f20b12fadffefc312427ce8b",
-  "status": "usulan penulis; naskah belum disetujui penulis dan belum dikirim ke panitia",
+  "generated_at": "2026-12-04T10:31:37+00:00",
+  "source": "Policy brief PRISA 2026, bagian Rekomendasi Kebijakan",
+  "manuscript_sha256": "0b65e1dcb2d87519b6842a13565a76ee50bcae5d4059ba12670ec247bbcbf1e3",
   "blocks": [
     {
       "type": "h3",

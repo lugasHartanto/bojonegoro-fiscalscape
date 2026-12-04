@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:48:02+00:00",
+  "generated_at": "2026-12-04T10:31:37+00:00",
   "geography": {
     "code": "35.22",
     "name": "Kabupaten Bojonegoro",
@@ -334,7 +334,7 @@
       "unit": "persen",
       "source_institution": "Kemenkes (SSGI/SKI)",
       "methodological_changes": [],
-      "availability_note": "Bukan data BPS; tidak diakuisisi pada Prompt 04 (metode SSGI 2021–2022 vs SKI 2023 berbeda).",
+      "availability_note": "Bukan data BPS; tidak diakuisisi (metode SSGI 2021–2022 vs SKI 2023 berbeda).",
       "extracted": false,
       "baseline_group": null,
       "coverage": {
@@ -7592,7 +7592,7 @@
       "is_provisional": false,
       "notes": [
         "Baris tahun 2025 dari tabel deret waktu terbitan bjn-pr-miskin-2026",
-        "Nilai berbeda di data/raw/bps/bojonegoro/bjn-pr-miskin-2025/bjn-pr-miskin-2025.pdf: 0,48 (dipertahankan sebagai korroborasi)"
+        "Nilai berbeda di bjn-pr-miskin-2025.pdf: 0,48 (dipertahankan sebagai korroborasi)"
       ],
       "source_page_or_table": "halaman 5–6, Tabel 2 Indeks Kedalaman (P1) dan Keparahan (P2) Kemiskinan Kabupaten Bojonegoro",
       "extraction_method": "pdf_text_extraction",

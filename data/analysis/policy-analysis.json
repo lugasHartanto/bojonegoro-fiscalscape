@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:47:14+00:00",
+  "generated_at": "2026-12-04T10:31:37+00:00",
   "benchmarks": [
     {
       "indicator_id": "grdp_growth",
@@ -1268,7 +1268,7 @@
           "program_code": "1.03.08",
           "budget_lra_idr": "221391284011.00",
           "realization_idr": "210431788404.00",
-          "source_document": "data/raw/bpkad/2023/detail/laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
+          "source_document": "laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2023 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1278,7 +1278,7 @@
           "program_code": "1.03.07",
           "budget_lra_idr": "41918774800.00",
           "realization_idr": "27324445940.00",
-          "source_document": "data/raw/bpkad/2023/detail/laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
+          "source_document": "laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2023 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1288,7 +1288,7 @@
           "program_code": "1.03.09",
           "budget_lra_idr": "21231301400.00",
           "realization_idr": "16908309727.00",
-          "source_document": "data/raw/bpkad/2023/detail/laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
+          "source_document": "laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2023 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1298,7 +1298,7 @@
           "program_code": "1.03.08",
           "budget_lra_idr": "15454886581.00",
           "realization_idr": "14662396393.00",
-          "source_document": "data/raw/bpkad/2023/detail/laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
+          "source_document": "laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-perumahan-kawasan-permukiman-dan-c_4422.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2023 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1308,7 +1308,7 @@
           "program_code": "1.03.12",
           "budget_lra_idr": "3802373500.00",
           "realization_idr": "3694285499.00",
-          "source_document": "data/raw/bpkad/2023/detail/laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-pekerjaan-umum-bina-marga-dan-pena_4420.pdf",
+          "source_document": "laporan_realisasi_anggaran_seluruh_skpd_perubahan_dinas-pekerjaan-umum-bina-marga-dan-pena_4420.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2023 (daftar paket/lokasi) atau daftar aset BMD."
         }
@@ -1385,7 +1385,7 @@
           "program_code": "1.03.08",
           "budget_lra_idr": "191115423472.00",
           "realization_idr": "181828897664.24",
-          "source_document": "data/raw/bpkad/2024/perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
+          "source_document": "perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2024 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1395,7 +1395,7 @@
           "program_code": "1.03.08",
           "budget_lra_idr": "30431099617.00",
           "realization_idr": "29003202953.64",
-          "source_document": "data/raw/bpkad/2024/perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
+          "source_document": "perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2024 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1405,7 +1405,7 @@
           "program_code": "1.03.11",
           "budget_lra_idr": "4421884200.00",
           "realization_idr": "3796905316.00",
-          "source_document": "data/raw/bpkad/2024/perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
+          "source_document": "perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2024 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1415,7 +1415,7 @@
           "program_code": "1.03.12",
           "budget_lra_idr": "896647500.00",
           "realization_idr": "705341032.00",
-          "source_document": "data/raw/bpkad/2024/perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
+          "source_document": "perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2024 (daftar paket/lokasi) atau daftar aset BMD."
         },
@@ -1425,7 +1425,7 @@
           "program_code": "1.03.11",
           "budget_lra_idr": "678909500.00",
           "realization_idr": "415573740.00",
-          "source_document": "data/raw/bpkad/2024/perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
+          "source_document": "perda_pertanggungjawaban_apbd_perubahan_5170.pdf",
           "why_unresolved": "Nomenklatur Permendagri 90/2019 tidak menyebut fungsi bangunan atau sasaran permukiman.",
           "evidence_needed": "DPA/RKA Dinas PU Cipta Karya 2024 (daftar paket/lokasi) atau daftar aset BMD."
         }
@@ -1885,6 +1885,6 @@
     "benchmarks": "BPS Provinsi Jawa Timur, tabel per kabupaten/kota (tahun yang sama)",
     "economy": "BPS Kabupaten Bojonegoro, BRS Pertumbuhan Ekonomi (Feb 2024, Mar 2026)",
     "apbdes": "Perda 10/2025 Pertanggungjawaban APBD 2024, Lampiran 12",
-    "productive_sector": "Lampiran I.3 LRA per SKPD 2023 dan Perda 10/2025 Lampiran I.4 (BPKAD); tier eksklusif, klasifikasi draf (pipelines/analysis/expenditure_stress_test.py)"
+    "productive_sector": "Lampiran I.3 LRA per SKPD 2023 dan Perda 10/2025 Lampiran I.4 (BPKAD); tier eksklusif, klasifikasi berbantuan AI"
   }
 }

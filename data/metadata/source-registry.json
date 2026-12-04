@@ -1,7 +1,7 @@
 {
   "registry_version": "0.6.0",
   "last_updated": "2026-12-01",
-  "note": "Status per Prompt 04 (2026-11-22).",
+  "note": "Status (2026-11-22).",
   "sources": [
     {
       "source_id": "djpk-sikd-apbd",
@@ -13,7 +13,7 @@
       ],
       "status": "verified",
       "expected_coverage": "Ringkasan APBD dan realisasi pemerintah daerah",
-      "verified_coverage": "Postur APBD Kab. Bojonegoro 2011–2026 (anggaran + realisasi, akun ringkas tanpa kode). 2011–2020 berlabel \"Murni/Perubahan\" (versi tidak spesifik); 2021–2026 berlabel \"Murni\". 2021 ditandai anomali oleh DJPK. 2026 s.d. November (YTD, diterima SIKD 21 Nov 2026). Prompt 03: ekspor bulanan kumulatif diunduh untuk 2021–2025; 2021–2022 hanya satu set data tahunan, 2023–2025 seri bulanan; Desember 2023 tidak diperbarui ke angka final.",
+      "verified_coverage": "Postur APBD Kab. Bojonegoro 2011–2026 (anggaran + realisasi, akun ringkas tanpa kode). 2011–2020 berlabel \"Murni/Perubahan\" (versi tidak spesifik); 2021–2026 berlabel \"Murni\". 2021 ditandai anomali oleh DJPK. 2026 s.d. November (YTD, diterima SIKD 21 Nov 2026). Ekspor bulanan kumulatif diunduh untuk 2021–2025; 2021–2022 hanya satu set data tahunan, 2023–2025 seri bulanan; Desember 2023 tidak diperbarui ke angka final.",
       "access_method": "web_portal",
       "last_checked": "2026-11-22",
       "notes": "Endpoint publik /portal/data/apbd dan /portal/csv_apbd (provinsi 13, pemda 04). Label versi anggaran tidak selalu sesuai dokumen daerah (lihat rekonsiliasi 2024). Label versi anggaran 2024 dan 2025 tidak sesuai dokumen daerah (lihat budget_version_inference.json)."
@@ -43,7 +43,7 @@
       ],
       "status": "verified",
       "expected_coverage": "Dokumen APBD, APBD perubahan, dan laporan realisasi daerah",
-      "verified_coverage": "Daftar dokumen transparansi 2009–2026 (JSON publik). Perda APBD tingkat kabupaten 2009–2024; 2025–2026 hanya per SKPD. LRA 2012–2025, LRA berjalan 2026 (s.d. 21 Sep 2026). Ringkasan Perda APBD 2021–2024. 28 PDF prioritas 2021–2026 diunduh. Prompt 03: LRA Lampiran I.3 per SKPD + PPKD 2023 (63 berkas) diunduh dan diparse (realisasi per sub kegiatan); sampel Rincian Perda/Penjabaran/DPA diperiksa.",
+      "verified_coverage": "Daftar dokumen transparansi 2009–2026 (JSON publik). Perda APBD tingkat kabupaten 2009–2024; 2025–2026 hanya per SKPD. LRA 2012–2025, LRA berjalan 2026 (s.d. 21 Sep 2026). Ringkasan Perda APBD 2021–2024. 28 PDF prioritas 2021–2026 diunduh. LRA Lampiran I.3 per SKPD + PPKD 2023 (63 berkas) diunduh dan diparse (realisasi per sub kegiatan); sampel Rincian Perda/Penjabaran/DPA diperiksa.",
       "access_method": "web_portal",
       "last_checked": "2026-11-22",
       "notes": "Banyak PDF hasil pindaian tanpa lapisan teks (perlu OCR atau transkripsi manual). Daftar dokumen dimuat via /id/transparansi (DataTables). Ditemukan unggahan ganda dengan isi identik tetapi byte berbeda (PPKD = BPKAD 2023); deteksi duplikat berbasis isi diterapkan."
@@ -109,7 +109,7 @@
       "verified_coverage": null,
       "access_method": "web_portal",
       "last_checked": "2026-11-22",
-      "notes": "Halaman publik APBDes dapat diakses; data dimuat dinamis. Tidak diakuisisi (APBDes di luar lingkup Prompt 02)."
+      "notes": "Halaman publik APBDes dapat diakses; data dimuat dinamis. Tidak diakuisisi (APBDes di luar lingkup awal)."
     },
     {
       "source_id": "jdih-bojonegoro",
@@ -168,7 +168,7 @@
       ],
       "status": "verified",
       "expected_coverage": "Scholarly metadata (titles, abstracts, DOIs)",
-      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22 (Prompt 08)",
+      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22",
       "access_method": "open_data_api",
       "last_checked": "2026-11-22",
       "notes": "Unauthenticated; no e-mail or credentials sent; metadata only."
@@ -183,7 +183,7 @@
       ],
       "status": "verified",
       "expected_coverage": "Scholarly metadata (titles, abstracts, DOIs)",
-      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22 (Prompt 08)",
+      "verified_coverage": "Search and DOI records 2021-11-22 to 2026-11-22",
       "access_method": "open_data_api",
       "last_checked": "2026-11-22",
       "notes": "Unauthenticated; no e-mail or credentials sent; metadata only."

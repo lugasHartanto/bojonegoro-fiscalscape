@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:53:14+00:00",
+  "generated_at": "2026-12-04T10:35:17+00:00",
   "clusters": {
     "A": "Public finance and budget quality",
     "B": "Performance-based budgeting",
@@ -573,7 +573,7 @@
   ],
   "synthesis": {
     "version": "1.0.0",
-    "source": "research/literature-review/evidence-synthesis.md",
+    "source": "Sintesis bukti tinjauan literatur",
     "conclusions": [
       {
         "id": "Q1",

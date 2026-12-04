@@ -1,7 +1,7 @@
 {
   "registry_version": "0.3.0",
   "last_updated": "2026-11-22",
-  "note": "Candidate indicators for five dimensions (Prompt 04). 'extracted' = normalized into data/processed/outcomes. Coverage per year: data/metadata/outcome-coverage-matrix.json. No values are stored here.",
+  "note": "Indikator kandidat untuk lima dimensi pembangunan. Nilai indikator ada di dataset hasil pembangunan.",
   "indicators": [
     {
       "indicator_id": "poverty_rate_p0",
@@ -191,7 +191,7 @@
       ],
       "methodological_changes": [],
       "research_relevance": "Gizi anak.",
-      "availability_note": "Bukan data BPS; tidak diakuisisi pada Prompt 04 (metode SSGI 2021–2022 vs SKI 2023 berbeda).",
+      "availability_note": "Bukan data BPS; tidak diakuisisi (metode SSGI 2021–2022 vs SKI 2023 berbeda).",
       "extracted": false
     },
     {
